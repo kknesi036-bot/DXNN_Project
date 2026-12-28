@@ -1,0 +1,180 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 344B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.8s
+
+#3 [1/4] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#3 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#3 sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 248B / 248B 0.2s done
+#3 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 3.34MB / 3.34MB 0.6s done
+#3 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 16.04MB / 16.04MB 0.9s done
+#3 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 28.25MB / 28.25MB 1.7s done
+#3 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 0.9s done
+#3 extracting sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0.2s done
+#3 extracting sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 0.6s done
+#3 extracting sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 0.0s done
+#3 DONE 3.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [2/3] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.7.1+cpu torchvision==0.22.1+cpu
+#5 CACHED
+
+#6 [3/3] RUN pip install --no-cache-dir numpy==1.26.4 onnx==1.17.0 onnxruntime==1.21.1
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:7defb2c9bd3da676110809881177e2d6ad4fad393f071a63756bc8e56eaa17c6 done
+#7 exporting config sha256:00b74bf20904d63f7448532b38728c876a6d14232eacbc4f0fa9c141d84b0435 done
+#7 exporting attestation manifest sha256:7209bda1b877771d77be19f4833e2aae7f39fb09d4bacbb100561c850f8cb6f6 0.0s done
+#7 exporting manifest list sha256:f82121fd50ac775d03df7704c628d1eba43eda0a59793f69aa2c862b9f5c651c
+#7 exporting manifest list sha256:f82121fd50ac775d03df7704c628d1eba43eda0a59793f69aa2c862b9f5c651c 0.0s done
+#7 naming to docker.io/library/dxnn-ufld:1 done
+#7 unpacking to docker.io/library/dxnn-ufld:1 0.0s done
+#7 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/gn9up7llu76cd1j8py13u4906
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+<All keys matched successfully>
+{
+  "original": {
+    "bytes": 178147972,
+    "sha256": "7cb18e128fda9f7f6be36a338dd8e7a2a948ce2a03dad878f0e651409b4a5b51"
+  },
+  "onnx": {
+    "bytes": 178080856,
+    "sha256": "91a9c8364ffd2ec86cd0ca0f43552fbe4da1eb5880590e5da2130ca1525e6a77"
+  },
+  "parameters": 44522192,
+  "ops": {
+    "Conv": 21,
+    "Relu": 18,
+    "MaxPool": 1,
+    "Add": 8,
+    "Constant": 2,
+    "Reshape": 2,
+    "Gemm": 2
+  },
+  "macs": {
+    "/model/conv1/Conv": 541900800,
+    "/model/layer1/layer1.0/conv1/Conv": 530841600,
+    "/model/layer1/layer1.0/conv2/Conv": 530841600,
+    "/model/layer1/layer1.1/conv1/Conv": 530841600,
+    "/model/layer1/layer1.1/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/conv1/Conv": 265420800,
+    "/model/layer2/layer2.0/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer2/layer2.1/conv1/Conv": 530841600,
+    "/model/layer2/layer2.1/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/conv1/Conv": 265420800,
+    "/model/layer3/layer3.0/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer3/layer3.1/conv1/Conv": 530841600,
+    "/model/layer3/layer3.1/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/conv1/Conv": 265420800,
+    "/model/layer4/layer4.0/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer4/layer4.1/conv1/Conv": 530841600,
+    "/model/layer4/layer4.1/conv2/Conv": 530841600,
+    "/pool/Conv": 921600,
+    "/cls/cls.0/Gemm": 3686400,
+    "/cls/cls.2/Gemm": 29638656
+  },
+  "total_mac": 8361824256,
+  "images": {
+    "CarND-Advanced-Lane-Lines-straight_lines1.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.427428959592362e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-straight_lines2.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 5.481982725541457e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test1.jpg": {
+      "max_abs": 6.198883056640625e-06,
+      "mean_abs": 5.343530347090564e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test2.jpg": {
+      "max_abs": 1.0013580322265625e-05,
+      "mean_abs": 7.263922157108027e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test3.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.81909603170061e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test4.jpg": {
+      "max_abs": 4.76837158203125e-06,
+      "mean_abs": 3.6480125231719285e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test5.jpg": {
+      "max_abs": 7.152557373046875e-06,
+      "mean_abs": 7.228106824186398e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test6.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.295231630952912e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.989038527332013e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteRight.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 8.137953386722074e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.207733693168848e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve2.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 4.8478466396773e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowLeft.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.118452008900931e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-whiteCarLaneSwitch.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 4.741682175790629e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    }
+  }
+}

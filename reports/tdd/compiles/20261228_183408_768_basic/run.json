@@ -1,0 +1,21 @@
+{
+  "cmd": [
+    "dxcom",
+    "-m",
+    "onnx/meta_yolov8m_768_basic.onnx",
+    "-c",
+    "configs/meta_yolov8m_768_basic.json",
+    "-o",
+    "logs/20261228_183408_768_basic",
+    "--opt_level",
+    "0"
+  ],
+  "source": "models/meta_yolov8m/export/meta_yolov8m_768.onnx",
+  "onnx_sha256": "9f1bb236fbe86278e5f50e8e9ab73fbc9dffe56481da89e011b17bd3aaaccab5",
+  "calibration": 84,
+  "exit": 0,
+  "seconds": 551.833,
+  "peak_KiB_upper": 1186680,
+  "bytes": 54906635,
+  "sha256": "35197bd869110fb5a4a6001efa03b0a726a929b0731f9c2baa66635913a06ef7"
+}

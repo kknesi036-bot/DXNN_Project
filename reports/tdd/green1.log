@@ -1,0 +1,33 @@
+...F...F......................                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_resize[model-shape3] ___________________________
+tests/test_contracts.py:25: in test_resize
+    np.testing.assert_equal(t[0,:,192,192],[0,0,1])
+/usr/lib/python3.10/contextlib.py:79: in inner
+    return func(*args, **kwds)
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 3 / 3 (100%)
+E   Max absolute difference: 0.55294117
+E   Max relative difference: 0.55294117
+E    x: array([0.447059, 0.447059, 0.447059], dtype=float32)
+E    y: array([0, 0, 1])
+_________________________ test_resize[release-shape3] __________________________
+tests/test_contracts.py:25: in test_resize
+    np.testing.assert_equal(t[0,:,192,192],[0,0,1])
+/usr/lib/python3.10/contextlib.py:79: in inner
+    return func(*args, **kwds)
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 3 / 3 (100%)
+E   Max absolute difference: 0.55294117
+E   Max relative difference: 0.55294117
+E    x: array([0.447059, 0.447059, 0.447059], dtype=float32)
+E    y: array([0, 0, 1])
+------------------- generated xml file: /p/tests/green1.xml --------------------
+=========================== short test summary info ============================
+FAILED tests/test_contracts.py::test_resize[model-shape3] - AssertionError: 
+FAILED tests/test_contracts.py::test_resize[release-shape3] - AssertionError: 
+2 failed, 28 passed in 4.31s

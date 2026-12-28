@@ -1,0 +1,195 @@
+{
+  "original": {
+    "bytes": 7771218,
+    "sha256": "888397b96d761c89db40bc9c305838e8652660f5e282c2cadebbe8d2951a77a8",
+    "producer": "pytorch",
+    "version": "2.3.1",
+    "opset": 17,
+    "inputs": {
+      "images": [
+        "FLOAT, 1x3x384x384",
+        [
+          1,
+          3,
+          384,
+          384
+        ]
+      ]
+    },
+    "outputs": {
+      "output0": [
+        "FLOAT, batchx7",
+        [
+          "batch",
+          7
+        ]
+      ]
+    },
+    "ops": {
+      "Conv": 186,
+      "Sigmoid": 180,
+      "Mul": 182,
+      "Slice": 21,
+      "Concat": 35,
+      "AveragePool": 5,
+      "Add": 46,
+      "MaxPool": 3,
+      "Resize": 2,
+      "Reshape": 5,
+      "Split": 2,
+      "Transpose": 3,
+      "Softmax": 1,
+      "Sub": 2,
+      "Div": 1,
+      "Unsqueeze": 2,
+      "MatMul": 1,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "Cast": 3,
+      "Squeeze": 1,
+      "NonMaxSuppression": 1,
+      "Gather": 5,
+      "Flatten": 3
+    },
+    "macs": 1274602752
+  },
+  "network": {
+    "bytes": 7723838,
+    "sha256": "25699efb44cc1a90e7e2d544760df11b92ffbd6f9c734e7bf3498dfe568b6237",
+    "producer": "onnx.utils.extract_model",
+    "version": "",
+    "opset": 17,
+    "inputs": {
+      "images": [
+        "FLOAT, 1x3x384x384",
+        [
+          1,
+          3,
+          384,
+          384
+        ]
+      ]
+    },
+    "outputs": {
+      "/model/model.22/Concat_output_0": [
+        "FLOAT, 1x65x48x48",
+        [
+          1,
+          65,
+          48,
+          48
+        ]
+      ],
+      "/model/model.22/Concat_1_output_0": [
+        "FLOAT, 1x65x24x24",
+        [
+          1,
+          65,
+          24,
+          24
+        ]
+      ],
+      "/model/model.22/Concat_2_output_0": [
+        "FLOAT, 1x65x12x12",
+        [
+          1,
+          65,
+          12,
+          12
+        ]
+      ]
+    },
+    "ops": {
+      "Conv": 185,
+      "Sigmoid": 179,
+      "Mul": 179,
+      "Slice": 16,
+      "Concat": 30,
+      "AveragePool": 5,
+      "Add": 42,
+      "MaxPool": 3,
+      "Resize": 2
+    },
+    "macs": 1274360832
+  },
+  "postprocess": {
+    "bytes": 48121,
+    "sha256": "f4c5cd289d7da0edb95f03c4df27fb9005d5cd5cecc52f81c6c935f2e06629a1",
+    "producer": "onnx.utils.extract_model",
+    "version": "",
+    "opset": 17,
+    "inputs": {
+      "/model/model.22/Concat_output_0": [
+        "FLOAT, 1x65x48x48",
+        [
+          1,
+          65,
+          48,
+          48
+        ]
+      ],
+      "/model/model.22/Concat_1_output_0": [
+        "FLOAT, 1x65x24x24",
+        [
+          1,
+          65,
+          24,
+          24
+        ]
+      ],
+      "/model/model.22/Concat_2_output_0": [
+        "FLOAT, 1x65x12x12",
+        [
+          1,
+          65,
+          12,
+          12
+        ]
+      ]
+    },
+    "outputs": {
+      "output0": [
+        "FLOAT, batchx7",
+        [
+          "batch",
+          7
+        ]
+      ]
+    },
+    "ops": {
+      "Reshape": 5,
+      "Concat": 5,
+      "Split": 2,
+      "Transpose": 3,
+      "Softmax": 1,
+      "Conv": 1,
+      "Sub": 2,
+      "Add": 4,
+      "Div": 1,
+      "Mul": 3,
+      "Sigmoid": 1,
+      "Slice": 5,
+      "Unsqueeze": 2,
+      "MatMul": 1,
+      "ReduceMax": 1,
+      "ArgMax": 1,
+      "Cast": 3,
+      "Squeeze": 1,
+      "NonMaxSuppression": 1,
+      "Gather": 5,
+      "Flatten": 3
+    },
+    "macs": 241920
+  },
+  "NMS": {
+    "/end2end/Constant_24_output_0": [
+      100
+    ],
+    "/end2end/Constant_25_output_0": [
+      0.44999998807907104
+    ],
+    "/end2end/Constant_26_output_0": [
+      0.0010000000474974513
+    ]
+  }
+}

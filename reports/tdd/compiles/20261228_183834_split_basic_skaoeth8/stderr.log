@@ -1,0 +1,1830 @@
+[0;93m2026-12-28 18:38:35.241735880 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Loading ONNX model:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:  25%|██▌       | 1/4 [00:00<00:00,  4.42step/s]Try to change opset and IR version to 21 and 10:  25%|██▌       | 1/4 [00:00<00:00,  4.42step/s]Try to change opset and IR version to 21 and 10:  50%|█████     | 2/4 [00:00<00:00,  4.88step/s]Running shape inference:  50%|█████     | 2/4 [00:00<00:00,  4.88step/s]                        Converting ONNX to Internal IR:  75%|███████▌  | 3/4 [00:00<00:00,  4.88step/s]                                                                               Compiling Model :   0%|          | 0.0/1.0 [00:00<?, ?model/s ]
+Running Surgeon:   0%|          | 0/3 [00:00<?, ?step/s][A
+Running Surgeon: 100%|██████████| 3/3 [00:00<00:00, 28.44step/s][A
+                                                                [ACompiling Model :  20%|██        | 0.2/1.0 [00:00<00:00,  1.42model/s ]
+Classifying nodes:   0%|          | 0/465 [00:00<?, ?node/s][A
+                                                            [A                                                                       Compiling Model :  20%|██        | 0.2/1.0 [00:01<00:00,  1.42model/s ]
+Partitioning graph:   0%|          | 0/3 [00:00<?, ?step/s][A
+Separating nodes:   0%|          | 0/3 [00:00<?, ?step/s]  [A
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 492.35step/s][A                                                                       
+                                                                [ACompiling Model :  20%|██        | 0.2/1.0 [00:01<00:00,  1.42model/s ]
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 116.40step/s][A
+Setting up Group connections:  67%|██████▋   | 2/3 [00:00<00:00, 207.27step/s][A
+                                                                              [ACompiling Model :  30%|███       | 0.3/1.0 [00:01<00:04,  5.96s/model ]
+Quantizing graph:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=N/A][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:17<00:53, 17.82s/step, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:17<00:53, 17.82s/step]                     [A
+Running Calibration:  25%|██▌       | 1/4 [00:17<00:53, 17.82s/step]           [A
+
+Calibration:   0%|          | 0/100 [00:00<?, ?data/s][A[A
+
+Calibration:   1%|          | 1/100 [00:00<00:56,  1.76data/s][A[A
+
+Calibration:   2%|▏         | 2/100 [00:01<00:50,  1.93data/s][A[A
+
+Calibration:   3%|▎         | 3/100 [00:01<00:46,  2.09data/s][A[A
+
+Calibration:   4%|▍         | 4/100 [00:01<00:46,  2.07data/s][A[A
+
+Calibration:   5%|▌         | 5/100 [00:02<00:47,  2.01data/s][A[A
+
+Calibration:   6%|▌         | 6/100 [00:02<00:46,  2.01data/s][A[A
+
+Calibration:   7%|▋         | 7/100 [00:03<00:46,  2.02data/s][A[A
+
+Calibration:   8%|▊         | 8/100 [00:04<00:47,  1.96data/s][A[A
+
+Calibration:   9%|▉         | 9/100 [00:04<00:45,  2.01data/s][A[A
+
+Calibration:  10%|█         | 10/100 [00:05<00:45,  2.00data/s][A[A
+
+Calibration:  11%|█         | 11/100 [00:05<00:43,  2.04data/s][A[A
+
+Calibration:  12%|█▏        | 12/100 [00:05<00:43,  2.01data/s][A[A
+
+Calibration:  13%|█▎        | 13/100 [00:06<00:42,  2.04data/s][A[A
+
+Calibration:  14%|█▍        | 14/100 [00:06<00:42,  2.05data/s][A[A
+
+Calibration:  15%|█▌        | 15/100 [00:07<00:40,  2.08data/s][A[A
+
+Calibration:  16%|█▌        | 16/100 [00:07<00:40,  2.07data/s][A[A
+
+Calibration:  17%|█▋        | 17/100 [00:08<00:40,  2.06data/s][A[A
+
+Calibration:  18%|█▊        | 18/100 [00:08<00:39,  2.06data/s][A[A
+
+Calibration:  19%|█▉        | 19/100 [00:09<00:39,  2.05data/s][A[A
+
+Calibration:  20%|██        | 20/100 [00:09<00:38,  2.09data/s][A[A
+
+Calibration:  21%|██        | 21/100 [00:10<00:38,  2.05data/s][A[A
+
+Calibration:  22%|██▏       | 22/100 [00:10<00:37,  2.07data/s][A[A
+
+Calibration:  23%|██▎       | 23/100 [00:11<00:36,  2.09data/s][A[A
+
+Calibration:  24%|██▍       | 24/100 [00:11<00:37,  2.05data/s][A[A
+
+Calibration:  25%|██▌       | 25/100 [00:12<00:36,  2.08data/s][A[A
+
+Calibration:  26%|██▌       | 26/100 [00:12<00:34,  2.14data/s][A[A
+
+Calibration:  27%|██▋       | 27/100 [00:13<00:34,  2.12data/s][A[A
+
+Calibration:  28%|██▊       | 28/100 [00:13<00:33,  2.16data/s][A[A
+
+Calibration:  29%|██▉       | 29/100 [00:14<00:33,  2.13data/s][A[A
+
+Calibration:  30%|███       | 30/100 [00:14<00:33,  2.12data/s][A[A
+
+Calibration:  31%|███       | 31/100 [00:15<00:32,  2.10data/s][A[A
+
+Calibration:  32%|███▏      | 32/100 [00:15<00:32,  2.07data/s][A[A
+
+Calibration:  33%|███▎      | 33/100 [00:16<00:32,  2.07data/s][A[A
+
+Calibration:  34%|███▍      | 34/100 [00:16<00:31,  2.10data/s][A[A
+
+Calibration:  35%|███▌      | 35/100 [00:16<00:31,  2.07data/s][A[A
+
+                                                               [A[A
+Running Calibration:  50%|█████     | 2/4 [00:34<00:34, 17.43s/step][A
+Extracting Quantization Parameters:  50%|█████     | 2/4 [00:34<00:34, 17.43s/step][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:35<00:17, 17.43s/step]             [A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:35<00:17, 17.43s/step, Current Graph=N/A][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:35<00:17, 17.43s/step, Current Graph=npu_0][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:36<00:17, 17.43s/step]                     [A
+Quantizing NPU Graphs: 100%|██████████| 4/4 [00:36<00:00,  6.84s/step][A
+                                                                      [ACompiling Model :  40%|████      | 0.4/1.0 [00:37<01:23, 138.76s/model ]
+Optimizing NPU models:   0%|          | 0/1 [00:00<?, ?model/s][A
+
+Optimizing graph:   0%|          | 0/4 [00:00<?, ?step/s][A[A
+
+Running initial node optimizer:   0%|          | 0/4 [00:00<?, ?step/s][A[A
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:02<00:08,  2.79s/step][A[A                                                                        
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:40<01:23, 138.76s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:02<00:08,  2.79s/step][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:02<?, ?model/s][A                                                                        
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:40<01:23, 138.76s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:02<00:08,  2.79s/step][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:02<?, ?model/s][A                                                                        
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:40<01:23, 138.76s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:02<00:08,  2.79s/step][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:02<?, ?model/s][A
+
+Change Ops to Internal Ops:  25%|██▌       | 1/4 [00:02<00:08,  2.79s/step]    [A[A
+
+Change Ops to Internal Ops:  50%|█████     | 2/4 [00:03<00:03,  1.68s/step][A[A
+
+Data Format Conversion for NPU:  50%|█████     | 2/4 [00:03<00:03,  1.68s/step][A[A
+
+Data Format Conversion for PPU:  75%|███████▌  | 3/4 [00:03<00:01,  1.68s/step][A[A
+
+Deciding Input Formats for NPU:  75%|███████▌  | 3/4 [00:03<00:01,  1.68s/step][A[A
+
+                                                                               [A[A
+Optimizing NPU models: 100%|██████████| 1/1 [00:03<00:00,  3.73s/model][A
+                                                                       [A
+Lowering for Backend:   0%|          | 0/1 [00:00<?, ?model/s][A
+                                                              [ACompiling Model :  70%|███████   | 0.7/1.0 [00:41<00:18, 61.13s/model ] 
+Preparing Frontend IR:   0%|          | 0/1048 [00:00<?, ?op/s][A
+Preparing Frontend IR:   1%|          | 13/1048 [00:00<00:08, 126.67op/s][A
+Preparing Frontend IR:   2%|▏         | 26/1048 [00:00<00:08, 119.39op/s][A
+Preparing Frontend IR:   4%|▎         | 38/1048 [00:00<00:08, 116.92op/s][A
+Preparing Frontend IR:   5%|▍         | 50/1048 [00:00<00:08, 115.40op/s][A
+Preparing Frontend IR:   6%|▌         | 62/1048 [00:00<00:08, 115.77op/s][A
+Preparing Frontend IR:   7%|▋         | 74/1048 [00:00<00:08, 115.03op/s][A
+Preparing Frontend IR:   8%|▊         | 86/1048 [00:00<00:08, 114.02op/s][A
+Preparing Frontend IR:   9%|▉         | 98/1048 [00:00<00:08, 113.71op/s][A
+Preparing Frontend IR:  10%|█         | 110/1048 [00:00<00:08, 113.60op/s][A
+Preparing Frontend IR:  12%|█▏        | 122/1048 [00:01<00:08, 113.49op/s][A
+Preparing Frontend IR:  13%|█▎        | 134/1048 [00:01<00:08, 113.16op/s][A
+Preparing Frontend IR:  14%|█▍        | 146/1048 [00:01<00:07, 113.56op/s][A
+Preparing Frontend IR:  15%|█▌        | 158/1048 [00:01<00:07, 111.95op/s][A
+Preparing Frontend IR:  16%|█▌        | 170/1048 [00:01<00:08, 103.50op/s][A
+Preparing Frontend IR:  17%|█▋        | 181/1048 [00:01<00:08, 97.37op/s] [A
+Preparing Frontend IR:  18%|█▊        | 191/1048 [00:01<00:08, 97.86op/s][A
+Preparing Frontend IR:  19%|█▉        | 202/1048 [00:01<00:08, 101.06op/s][A
+Preparing Frontend IR:  20%|██        | 213/1048 [00:01<00:08, 103.51op/s][A
+Preparing Frontend IR:  21%|██▏       | 225/1048 [00:02<00:07, 105.38op/s][A
+Preparing Frontend IR:  23%|██▎       | 236/1048 [00:02<00:07, 106.23op/s][A
+Preparing Frontend IR:  24%|██▎       | 248/1048 [00:02<00:07, 107.76op/s][A
+Preparing Frontend IR:  25%|██▍       | 259/1048 [00:02<00:07, 107.53op/s][A
+Preparing Frontend IR:  26%|██▌       | 270/1048 [00:02<00:07, 108.02op/s][A
+Preparing Frontend IR:  27%|██▋       | 282/1048 [00:02<00:07, 108.83op/s][A
+Preparing Frontend IR:  28%|██▊       | 294/1048 [00:02<00:06, 109.50op/s][A
+Preparing Frontend IR:  29%|██▉       | 305/1048 [00:02<00:06, 108.98op/s][A
+Preparing Frontend IR:  30%|███       | 317/1048 [00:02<00:06, 109.63op/s][A
+Preparing Frontend IR:  31%|███▏      | 329/1048 [00:03<00:06, 109.72op/s][A
+Preparing Frontend IR:  32%|███▏      | 340/1048 [00:03<00:06, 109.11op/s][A
+Preparing Frontend IR:  33%|███▎      | 351/1048 [00:03<00:06, 107.83op/s][A
+Preparing Frontend IR:  35%|███▍      | 362/1048 [00:03<00:06, 107.56op/s][A
+Preparing Frontend IR:  36%|███▌      | 373/1048 [00:03<00:06, 107.58op/s][A
+Preparing Frontend IR:  37%|███▋      | 385/1048 [00:03<00:06, 108.30op/s][A
+Preparing Frontend IR:  38%|███▊      | 396/1048 [00:03<00:06, 107.52op/s][A
+Preparing Frontend IR:  39%|███▉      | 407/1048 [00:03<00:05, 107.18op/s][A
+Preparing Frontend IR:  40%|███▉      | 418/1048 [00:03<00:05, 107.21op/s][A
+Preparing Frontend IR:  41%|████      | 430/1048 [00:03<00:05, 108.44op/s][A
+Preparing Frontend IR:  42%|████▏     | 441/1048 [00:04<00:05, 108.69op/s][A
+Preparing Frontend IR:  43%|████▎     | 453/1048 [00:04<00:05, 109.63op/s][A
+Preparing Frontend IR:  44%|████▍     | 464/1048 [00:04<00:05, 109.62op/s][A
+Preparing Frontend IR:  45%|████▌     | 476/1048 [00:04<00:05, 109.94op/s][A
+Preparing Frontend IR:  47%|████▋     | 488/1048 [00:04<00:05, 110.04op/s][A
+Preparing Frontend IR:  48%|████▊     | 500/1048 [00:04<00:04, 110.27op/s][A
+Preparing Frontend IR:  49%|████▉     | 512/1048 [00:04<00:04, 110.77op/s][A
+Preparing Frontend IR:  50%|█████     | 524/1048 [00:04<00:04, 110.45op/s][A
+Preparing Frontend IR:  51%|█████     | 536/1048 [00:04<00:04, 109.76op/s][A
+Preparing Frontend IR:  52%|█████▏    | 547/1048 [00:05<00:04, 109.67op/s][A
+Preparing Frontend IR:  53%|█████▎    | 558/1048 [00:05<00:04, 109.08op/s][A
+Preparing Frontend IR:  54%|█████▍    | 569/1048 [00:05<00:04, 108.92op/s][A
+Preparing Frontend IR:  55%|█████▌    | 581/1048 [00:05<00:04, 109.45op/s][A
+Preparing Frontend IR:  57%|█████▋    | 593/1048 [00:05<00:04, 110.10op/s][A
+Preparing Frontend IR:  58%|█████▊    | 605/1048 [00:05<00:04, 106.61op/s][A
+Preparing Frontend IR:  59%|█████▉    | 616/1048 [00:05<00:04, 104.57op/s][A
+Preparing Frontend IR:  60%|█████▉    | 627/1048 [00:05<00:04, 104.57op/s][A
+Preparing Frontend IR:  61%|██████    | 639/1048 [00:05<00:03, 106.70op/s][A
+Preparing Frontend IR:  62%|██████▏   | 651/1048 [00:05<00:03, 107.81op/s][A
+Preparing Frontend IR:  63%|██████▎   | 662/1048 [00:06<00:03, 107.72op/s][A
+Preparing Frontend IR:  64%|██████▍   | 673/1048 [00:06<00:03, 108.02op/s][A
+Preparing Frontend IR:  65%|██████▌   | 684/1048 [00:06<00:03, 101.47op/s][A
+Preparing Frontend IR:  66%|██████▋   | 695/1048 [00:06<00:05, 60.25op/s] [A
+Preparing Frontend IR:  67%|██████▋   | 704/1048 [00:06<00:06, 49.40op/s][A
+Preparing Frontend IR:  68%|██████▊   | 711/1048 [00:07<00:08, 40.27op/s][A
+Preparing Frontend IR:  68%|██████▊   | 717/1048 [00:07<00:08, 39.15op/s][A
+Preparing Frontend IR:  69%|██████▉   | 722/1048 [00:07<00:09, 33.13op/s][A
+Preparing Frontend IR:  69%|██████▉   | 726/1048 [00:07<00:11, 29.18op/s][A
+Preparing Frontend IR:  70%|██████▉   | 732/1048 [00:07<00:09, 32.13op/s][A
+Preparing Frontend IR:  71%|███████   | 739/1048 [00:08<00:08, 36.39op/s][A
+Preparing Frontend IR:  71%|███████   | 744/1048 [00:08<00:09, 32.26op/s][A
+Preparing Frontend IR:  71%|███████▏  | 748/1048 [00:08<00:09, 31.93op/s][A
+Preparing Frontend IR:  72%|███████▏  | 752/1048 [00:08<00:10, 27.56op/s][A
+Preparing Frontend IR:  72%|███████▏  | 758/1048 [00:08<00:09, 31.37op/s][A
+Preparing Frontend IR:  73%|███████▎  | 762/1048 [00:08<00:09, 31.14op/s][A
+Preparing Frontend IR:  73%|███████▎  | 766/1048 [00:09<00:10, 27.42op/s][A
+Preparing Frontend IR:  73%|███████▎  | 769/1048 [00:09<00:11, 24.92op/s][A
+Preparing Frontend IR:  74%|███████▍  | 775/1048 [00:09<00:09, 29.42op/s][A
+Preparing Frontend IR:  75%|███████▍  | 781/1048 [00:09<00:07, 34.75op/s][A
+Preparing Frontend IR:  75%|███████▍  | 785/1048 [00:09<00:07, 33.32op/s][A
+Preparing Frontend IR:  75%|███████▌  | 789/1048 [00:09<00:07, 32.55op/s][A
+Preparing Frontend IR:  76%|███████▌  | 793/1048 [00:10<00:09, 27.65op/s][A
+Preparing Frontend IR:  76%|███████▌  | 796/1048 [00:10<00:10, 24.87op/s][A
+Preparing Frontend IR:  77%|███████▋  | 802/1048 [00:10<00:08, 30.27op/s][A
+Preparing Frontend IR:  77%|███████▋  | 806/1048 [00:10<00:07, 30.38op/s][A
+Preparing Frontend IR:  77%|███████▋  | 810/1048 [00:10<00:09, 26.24op/s][A
+Preparing Frontend IR:  78%|███████▊  | 813/1048 [00:10<00:08, 26.39op/s][A
+Preparing Frontend IR:  78%|███████▊  | 818/1048 [00:10<00:07, 30.15op/s][A
+Preparing Frontend IR:  79%|███████▊  | 824/1048 [00:11<00:06, 34.70op/s][A
+Preparing Frontend IR:  79%|███████▉  | 830/1048 [00:11<00:05, 40.60op/s][A
+Preparing Frontend IR:  80%|███████▉  | 837/1048 [00:11<00:04, 44.33op/s][A
+Preparing Frontend IR:  80%|████████  | 843/1048 [00:11<00:04, 46.20op/s][A
+Preparing Frontend IR:  81%|████████  | 848/1048 [00:11<00:04, 44.98op/s][A
+Preparing Frontend IR:  81%|████████▏ | 853/1048 [00:11<00:05, 38.93op/s][A
+Preparing Frontend IR:  82%|████████▏ | 858/1048 [00:11<00:06, 30.25op/s][A
+Preparing Frontend IR:  82%|████████▏ | 864/1048 [00:12<00:05, 34.18op/s][A
+Preparing Frontend IR:  83%|████████▎ | 868/1048 [00:12<00:05, 33.50op/s][A
+Preparing Frontend IR:  83%|████████▎ | 872/1048 [00:12<00:06, 28.63op/s][A
+Preparing Frontend IR:  84%|████████▎ | 876/1048 [00:12<00:05, 30.00op/s][A
+Preparing Frontend IR:  84%|████████▍ | 880/1048 [00:12<00:05, 31.73op/s][A
+Preparing Frontend IR:  85%|████████▍ | 887/1048 [00:12<00:03, 40.30op/s][A
+Preparing Frontend IR:  85%|████████▌ | 892/1048 [00:12<00:03, 41.18op/s][A
+Preparing Frontend IR:  86%|████████▌ | 897/1048 [00:13<00:04, 33.45op/s][A
+Preparing Frontend IR:  86%|████████▌ | 901/1048 [00:13<00:05, 29.07op/s][A
+Preparing Frontend IR:  86%|████████▋ | 905/1048 [00:13<00:05, 25.64op/s][A
+Preparing Frontend IR:  87%|████████▋ | 911/1048 [00:13<00:04, 30.73op/s][A
+Preparing Frontend IR:  87%|████████▋ | 915/1048 [00:13<00:04, 30.90op/s][A
+Preparing Frontend IR:  88%|████████▊ | 919/1048 [00:13<00:04, 26.75op/s][A
+Preparing Frontend IR:  88%|████████▊ | 922/1048 [00:14<00:04, 26.88op/s][A
+Preparing Frontend IR:  88%|████████▊ | 927/1048 [00:14<00:03, 30.82op/s][A
+Preparing Frontend IR:  89%|████████▉ | 933/1048 [00:14<00:03, 37.59op/s][A
+Preparing Frontend IR:  90%|████████▉ | 938/1048 [00:14<00:02, 38.82op/s][A
+Preparing Frontend IR:  90%|████████▉ | 943/1048 [00:14<00:02, 35.39op/s][A
+Preparing Frontend IR:  90%|█████████ | 947/1048 [00:14<00:03, 29.58op/s][A
+Preparing Frontend IR:  91%|█████████ | 951/1048 [00:14<00:03, 30.75op/s][A
+Preparing Frontend IR:  91%|█████████ | 955/1048 [00:14<00:02, 32.04op/s][A
+Preparing Frontend IR:  92%|█████████▏| 959/1048 [00:15<00:02, 32.03op/s][A
+Preparing Frontend IR:  92%|█████████▏| 963/1048 [00:15<00:03, 27.43op/s][A
+Preparing Frontend IR:  92%|█████████▏| 966/1048 [00:15<00:02, 27.52op/s][A
+Preparing Frontend IR:  93%|█████████▎| 971/1048 [00:15<00:02, 31.74op/s][A
+Preparing Frontend IR:  93%|█████████▎| 977/1048 [00:15<00:01, 38.28op/s][A
+Preparing Frontend IR:  94%|█████████▎| 982/1048 [00:15<00:01, 39.60op/s][A
+Preparing Frontend IR:  94%|█████████▍| 987/1048 [00:15<00:01, 35.58op/s][A
+Preparing Frontend IR:  95%|█████████▍| 991/1048 [00:16<00:01, 29.86op/s][A
+Preparing Frontend IR:  95%|█████████▍| 995/1048 [00:16<00:01, 31.03op/s][A
+Preparing Frontend IR:  95%|█████████▌| 999/1048 [00:16<00:01, 32.65op/s][A
+Preparing Frontend IR:  96%|█████████▌| 1003/1048 [00:16<00:01, 32.49op/s][A
+Preparing Frontend IR:  96%|█████████▌| 1007/1048 [00:16<00:01, 27.83op/s][A
+Preparing Frontend IR:  96%|█████████▋| 1010/1048 [00:16<00:01, 27.88op/s][A
+Preparing Frontend IR:  97%|█████████▋| 1015/1048 [00:16<00:01, 31.04op/s][A
+Preparing Frontend IR:  97%|█████████▋| 1021/1048 [00:16<00:00, 34.48op/s][A
+Preparing Frontend IR:  98%|█████████▊| 1025/1048 [00:17<00:00, 31.74op/s][A
+Preparing Frontend IR:  98%|█████████▊| 1031/1048 [00:17<00:00, 35.32op/s][A
+Preparing Frontend IR:  99%|█████████▉| 1035/1048 [00:17<00:00, 33.53op/s][A
+Preparing Frontend IR:  99%|█████████▉| 1040/1048 [00:17<00:00, 36.51op/s][A
+Preparing Frontend IR: 100%|█████████▉| 1044/1048 [00:17<00:00, 34.30op/s][A
+                                                                          [ACompiling Model :  73%|███████▎  | 0.7/1.0 [01:02<00:30, 112.34s/model ]
+Building layer attributes:   0%|          | 0/365 [00:00<?, ?layer/s][A
+                                                                     [A
+Building connections:   0%|          | 0/365 [00:00<?, ?connection/s][A
+                                                                     [A
+Build attributes:   0%|          | 0/365 [00:00<?, ?layer/s][A
+                                                            [ACompiling Model :  74%|███████▍  | 0.7/1.0 [01:02<00:27, 106.69s/model ]
+Memory Management:   0%|          | 0/365 [00:00<?, ?schedule/s][A
+Memory Management:   0%|          | 1/365 [00:00<01:09,  5.23schedule/s][A
+Memory Management:   1%|          | 3/365 [00:00<00:56,  6.45schedule/s][A
+Memory Management:   1%|▏         | 5/365 [00:00<00:38,  9.46schedule/s][A
+Memory Management:   2%|▏         | 9/365 [00:00<00:28, 12.50schedule/s][A
+Memory Management:   4%|▍         | 15/365 [00:01<00:19, 18.07schedule/s][A
+Memory Management:   5%|▌         | 19/365 [00:01<00:15, 21.75schedule/s][A
+Memory Management:   7%|▋         | 25/365 [00:01<00:13, 24.88schedule/s][A
+Memory Management:   8%|▊         | 29/365 [00:01<00:12, 27.62schedule/s][A
+Memory Management:  10%|█         | 37/365 [00:01<00:08, 38.51schedule/s][A
+Memory Management:  12%|█▏        | 42/365 [00:01<00:08, 39.43schedule/s][A
+Memory Management:  14%|█▎        | 50/365 [00:01<00:06, 47.83schedule/s][A
+Memory Management:  15%|█▌        | 56/365 [00:01<00:06, 45.99schedule/s][A
+Memory Management:  18%|█▊        | 65/365 [00:02<00:05, 56.63schedule/s][A
+Memory Management:  20%|██        | 74/365 [00:02<00:04, 64.89schedule/s][A
+Memory Management:  23%|██▎       | 85/365 [00:02<00:03, 73.97schedule/s][A
+Memory Management:  28%|██▊       | 104/365 [00:02<00:02, 102.64schedule/s][A
+Memory Management:  36%|███▌      | 130/365 [00:02<00:01, 144.52schedule/s][A
+Memory Management:  45%|████▌     | 165/365 [00:02<00:01, 199.49schedule/s][A
+Memory Management:  51%|█████     | 186/365 [00:02<00:01, 124.30schedule/s][A
+Memory Management:  56%|█████▌    | 203/365 [00:03<00:01, 123.13schedule/s][A
+Memory Management:  60%|██████    | 219/365 [00:03<00:01, 101.52schedule/s][A
+Memory Management:  64%|██████▎   | 232/365 [00:03<00:01, 89.68schedule/s] [A
+Memory Management:  67%|██████▋   | 243/365 [00:03<00:01, 68.25schedule/s][A
+Memory Management:  69%|██████▉   | 252/365 [00:03<00:01, 70.38schedule/s][A
+Memory Management:  72%|███████▏  | 263/365 [00:04<00:01, 77.52schedule/s][A
+Memory Management:  75%|███████▌  | 274/365 [00:04<00:01, 83.32schedule/s][A
+Memory Management:  78%|███████▊  | 284/365 [00:04<00:00, 83.74schedule/s][A
+Memory Management:  81%|████████  | 294/365 [00:04<00:00, 75.50schedule/s][A
+Memory Management:  87%|████████▋ | 318/365 [00:04<00:00, 110.69schedule/s][A
+Memory Management:  96%|█████████▌| 350/365 [00:04<00:00, 155.20schedule/s][A
+                                                                           [ACompiling Model :  81%|████████▏ | 0.8/1.0 [01:07<00:18, 97.09s/model ] 
+Processing datablocks:   0%|          | 0/365 [00:00<?, ?schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/3 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/5 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/4 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/3 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:   5%|▍         | 17/365 [00:00<00:02, 135.72schedule/s][A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  11%|█         | 41/365 [00:00<00:01, 189.89schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  18%|█▊        | 66/365 [00:00<00:01, 215.03schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  26%|██▋       | 96/365 [00:00<00:01, 245.04schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  34%|███▍      | 125/365 [00:00<00:00, 260.58schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  43%|████▎     | 156/365 [00:00<00:00, 275.06schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  51%|█████     | 186/365 [00:00<00:00, 279.64schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  59%|█████▉    | 216/365 [00:00<00:00, 282.76schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  67%|██████▋   | 245/365 [00:00<00:00, 271.93schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  75%|███████▍  | 273/365 [00:01<00:00, 189.22schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  82%|████████▏ | 301/365 [00:01<00:00, 205.91schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  90%|█████████ | 329/365 [00:01<00:00, 222.94schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  99%|█████████▊| 360/365 [00:01<00:00, 244.35schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+                                                                               [A
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A
+                                                 [ACompiling Model :  84%|████████▎ | 0.8/1.0 [01:08<00:15, 94.75s/model ]
+Setting DMA Registers:   0%|          | 0/365 [00:00<?, ?schedule/s][A
+Setting DMA Registers:   1%|▏         | 5/365 [00:00<00:26, 13.64schedule/s][A
+Setting DMA Registers:   2%|▏         | 8/365 [00:01<00:54,  6.55schedule/s][A
+Setting DMA Registers:   3%|▎         | 11/365 [00:01<01:08,  5.15schedule/s][A
+Setting DMA Registers:   3%|▎         | 12/365 [00:02<01:18,  4.48schedule/s][A
+Setting DMA Registers:   6%|▌         | 22/365 [00:02<00:29, 11.48schedule/s][A
+Setting DMA Registers:  10%|█         | 38/365 [00:02<00:12, 26.27schedule/s][A
+Setting DMA Registers:  14%|█▍        | 51/365 [00:02<00:09, 32.11schedule/s][A
+Setting DMA Registers:  29%|██▉       | 105/365 [00:03<00:02, 96.90schedule/s][A
+Setting DMA Registers:  48%|████▊     | 176/365 [00:03<00:00, 190.38schedule/s][A
+Setting DMA Registers:  58%|█████▊    | 212/365 [00:03<00:00, 209.53schedule/s][A
+Setting DMA Registers:  67%|██████▋   | 246/365 [00:03<00:00, 122.32schedule/s][A
+Setting DMA Registers:  79%|███████▉  | 289/365 [00:03<00:00, 160.90schedule/s][A
+Setting DMA Registers:  98%|█████████▊| 358/365 [00:04<00:00, 241.94schedule/s][A
+                                                                               [A
+Building RF data:   0%|          | 0/365 [00:00<?, ?schedule/s][A
+                                                               [ACompiling Model :  85%|████████▌ | 0.8/1.0 [01:13<00:16, 112.46s/model ]
+Generate Register Data:   0%|          | 0/365 [00:00<?, ?schedule/s][ACompiling Model :  87%|████████▋ | 0.9/1.0 [01:13<00:11, 93.49s/model ] 
+Generate Register Data:  17%|█▋        | 61/365 [00:00<00:00, 312.50schedule/s][ACompiling Model :  98%|█████████▊| 1.0/1.0 [01:13<00:00, 44.90s/model ]
+Generate Register Data:  88%|████████▊ | 321/365 [00:00<00:00, 1276.34schedule/s][A
+                                                                                 [A
+Saving outputs:   0%|          | 0/12 [00:00<?, ?step/s][A
+Creating directories:   0%|          | 0/12 [00:00<?, ?step/s][A
+Generating RMAP:   0%|          | 0/12 [00:00<?, ?step/s]     [A
+Generating RMAP:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s][A
+Writing RMAP:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+Generating RMAP meta info:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s][A
+Generating simulator info:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s][A
+Writing simulator info:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+Generating weights:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]    [A
+Writing weights:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+Generating dummy bit mask:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s][A
+Writing dummy bit mask:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+Generating PPU data:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+Writing PPU data:  17%|█▋        | 2/12 [00:00<00:02,  4.45step/s]   [A
+                                                                  [ACompiling Model : 100%|█████████▉| 1.0/1.0 [01:13<00:00, 74.15s/model ]

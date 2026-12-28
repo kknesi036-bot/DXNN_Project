@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="20" skipped="0" tests="30" time="5.261" timestamp="2026-12-28T18:34:43.089446+00:00" hostname="8d5dfb8f2317"><testcase classname="tests.test_contracts" name="test_resize[model-shape0]" time="0.031" /><testcase classname="tests.test_contracts" name="test_resize[model-shape1]" time="0.005" /><testcase classname="tests.test_contracts" name="test_resize[model-shape2]" time="0.003" /><testcase classname="tests.test_contracts" name="test_resize[model-shape3]" time="0.001"><failure message="cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x &gt; 0 in function 'resize'">tests/test_contracts.py:21: in test_resize
+    padded,r,pad=api.letterbox(im)
+models/yolov9t/postprocess.py:13: in letterbox
+    padded = cv2.copyMakeBorder(cv2.resize(bgr, (W,H)), round(y-.1), round(y+.1),
+E   cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x &gt; 0 in function 'resize'</failure></testcase><testcase classname="tests.test_contracts" name="test_resize[release-shape0]" time="0.002" /><testcase classname="tests.test_contracts" name="test_resize[release-shape1]" time="0.003" /><testcase classname="tests.test_contracts" name="test_resize[release-shape2]" time="0.003" /><testcase classname="tests.test_contracts" name="test_resize[release-shape3]" time="0.001"><failure message="cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x &gt; 0 in function 'resize'">tests/test_contracts.py:21: in test_resize
+    padded,r,pad=api.letterbox(im)
+postprocessing/postprocess.py:13: in letterbox
+    padded = cv2.copyMakeBorder(cv2.resize(bgr, (W,H)), round(y-.1), round(y+.1),
+E   cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x &gt; 0 in function 'resize'</failure></testcase><testcase classname="tests.test_contracts" name="test_restore[model]" time="0.001" /><testcase classname="tests.test_contracts" name="test_restore[release]" time="0.001" /><testcase classname="tests.test_contracts" name="test_bad_ratio[model-0]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[model--1]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[model-nan]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[model-inf]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[release-0]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[release--1]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[release-nan]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_bad_ratio[release-inf]" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_invalid_image[model]" time="0.000"><failure message="ZeroDivisionError: division by zero">tests/test_contracts.py:40: in test_invalid_image
+    with pytest.raises(ValueError): api.letterbox(np.empty((0,0,3)))
+models/yolov9t/postprocess.py:10: in letterbox
+    r = 384 / max(h, w)
+E   ZeroDivisionError: division by zero</failure></testcase><testcase classname="tests.test_contracts" name="test_invalid_image[release]" time="0.001"><failure message="ZeroDivisionError: division by zero">tests/test_contracts.py:40: in test_invalid_image
+    with pytest.raises(ValueError): api.letterbox(np.empty((0,0,3)))
+postprocessing/postprocess.py:10: in letterbox
+    r = 384 / max(h, w)
+E   ZeroDivisionError: division by zero</failure></testcase><testcase classname="tests.test_contracts" name="test_heads[model]" time="0.030"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:49: in test_heads
+    with pytest.raises(ValueError): c(a)
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_heads[release]" time="0.029"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:49: in test_heads
+    with pytest.raises(ValueError): c(a)
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_lane" time="0.001"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">tests/test_contracts.py:60: in test_lane
+    with pytest.raises(ValueError): decode(a,0,480)
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_kit_unknown_selection" time="0.017"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">/p/tests/test_contracts.py:69: in test_kit_unknown_selection
+    with pytest.raises(ValueError): runpy.run_path(str(ROOT/'scripts/kit_test.py'),run_name='__main__')
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_duplicate_manifest" time="0.018"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">/p/tests/test_contracts.py:77: in test_duplicate_manifest
+    with pytest.raises(ValueError): runpy.run_path(str(ROOT/'scripts/package.py'))
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_contracts" name="test_missing_cpu_samples" time="3.565"><failure message="Failed: DID NOT RAISE any of (&lt;class 'ValueError'&gt;, &lt;class 'FileNotFoundError'&gt;)">/p/tests/test_contracts.py:86: in test_missing_cpu_samples
+    with pytest.raises((ValueError,FileNotFoundError)):
+E   Failed: DID NOT RAISE any of (&lt;class 'ValueError'&gt;, &lt;class 'FileNotFoundError'&gt;)</failure></testcase><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[bad_magic]" time="0.044" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[short]" time="0.029"><failure message="struct.error: unpack requires a buffer of 4 bytes">tests/test_contracts.py:98: in test_corrupt_dxnn
+    with pytest.raises((ValueError,AssertionError)): verify.inspect(p)
+scripts/verify.py:7: in inspect
+    assert b[:4]==b'DXNN' and struct.unpack('&lt;I',b[4:8])==(8,)
+E   struct.error: unpack requires a buffer of 4 bytes</failure></testcase><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[truncated]" time="0.030" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[unknown_hash]" time="0.041"><failure message="StopIteration">tests/test_contracts.py:98: in test_corrupt_dxnn
+    with pytest.raises((ValueError,AssertionError)): verify.inspect(p)
+scripts/verify.py:36: in inspect
+    run=next(q for q in sorted(P('logs').glob('*/run.json'),reverse=True) if json.loads(q.read_text()).get('sha256')==sha)
+E   StopIteration</failure></testcase></testsuite></testsuites>

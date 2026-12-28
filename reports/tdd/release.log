@@ -1,0 +1,21 @@
+meta_yolov8m_640.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 65992704)]
+meta_yolov8m_768.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 91295424)]
+ufld_v1_culane_resnet18.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 50364288)]
+yolov9t_license_plate_384.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 8955648)]
+2026-12-28 18:41:02.938494339 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"
+meta_yolov8m_640.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 65992704)]
+meta_yolov8m_640 ['/model.22/cv2.0/cv2.0.2/Conv_output_0', '/model.22/cv3.0/cv3.0.2/Conv_output_0', '/model.22/cv2.2/cv2.2.2/Conv_output_0', '/model.22/cv3.2/cv3.2.2/Conv_output_0', '/model.22/cv2.1/cv2.1.2/Conv_output_0', '/model.22/cv3.1/cv3.1.2/Conv_output_0']
+5 0.0 {'Concat': 6, 'Reshape': 5, 'Split': 2, 'Sigmoid': 1, 'Transpose': 1, 'Softmax': 1, 'Conv': 1, 'Add': 4, 'Mul': 4}
+meta_yolov8m_768.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 91295424)]
+meta_yolov8m_768 ['/model.22/cv2.0/cv2.0.2/Conv_output_0', '/model.22/cv3.0/cv3.0.2/Conv_output_0', '/model.22/cv2.2/cv2.2.2/Conv_output_0', '/model.22/cv3.2/cv3.2.2/Conv_output_0', '/model.22/cv2.1/cv2.1.2/Conv_output_0', '/model.22/cv3.1/cv3.1.2/Conv_output_0']
+5 0.0 {'Concat': 6, 'Reshape': 5, 'Split': 2, 'Sigmoid': 1, 'Transpose': 1, 'Softmax': 1, 'Conv': 1, 'Add': 4, 'Mul': 4}
+ufld_v1_culane_resnet18.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 50364288)]
+ufld_v1_culane_resnet18 ['/cls/cls.2/Gemm_output_0']
+14 0.0 {'Reshape': 1}
+yolov9t_license_plate_384.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 8955648)]
+yolov9t_license_plate_384 ['/model/model.22/cv2.0/cv2.0.2/Conv_output_0', '/model/model.22/cv3.0/cv3.0.2/Conv_output_0', '/model/model.22/cv2.1/cv2.1.2/Conv_output_0', '/model/model.22/cv3.1/cv3.1.2/Conv_output_0', '/model/model.22/cv2.2/cv2.2.2/Conv_output_0', '/model/model.22/cv3.2/cv3.2.2/Conv_output_0']
+36 0.0 {'Concat': 8, 'Reshape': 10, 'Split': 2, 'Sigmoid': 1, 'Transpose': 4, 'Softmax': 1, 'Conv': 1, 'Add': 6, 'Mul': 6, 'Gather': 10, 'ReduceMax': 1, 'ArgMax': 1, 'Cast': 3, 'MatMul': 1, 'NonMaxSuppression': 1, 'Unsqueeze': 1}
+2026-12-28 18:41:14.249760134 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"
+plate_fixed_heads.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 14963136)]
+36 0.0
+DXM1-kit.tar.gz 185283902 03c73835269e7c3bbd9f5772e5e2e8921ae4e81833d7cb0bb381d45d8215bbf4

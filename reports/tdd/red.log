@@ -1,0 +1,129 @@
+...F...F..FFFFFFFFFFFFFFFF.F.F                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_resize[model-shape3] ___________________________
+tests/test_contracts.py:21: in test_resize
+    padded,r,pad=api.letterbox(im)
+models/yolov9t/postprocess.py:13: in letterbox
+    padded = cv2.copyMakeBorder(cv2.resize(bgr, (W,H)), round(y-.1), round(y+.1),
+E   cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x > 0 in function 'resize'
+_________________________ test_resize[release-shape3] __________________________
+tests/test_contracts.py:21: in test_resize
+    padded,r,pad=api.letterbox(im)
+postprocessing/postprocess.py:13: in letterbox
+    padded = cv2.copyMakeBorder(cv2.resize(bgr, (W,H)), round(y-.1), round(y+.1),
+E   cv2.error: OpenCV(4.11.0) /io/opencv/modules/imgproc/src/resize.cpp:4211: error: (-215:Assertion failed) inv_scale_x > 0 in function 'resize'
+___________________________ test_bad_ratio[model-0] ____________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+___________________________ test_bad_ratio[model--1] ___________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_bad_ratio[model-nan] ___________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_bad_ratio[model-inf] ___________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_bad_ratio[release-0] ___________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_bad_ratio[release--1] __________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_________________________ test_bad_ratio[release-nan] __________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_________________________ test_bad_ratio[release-inf] __________________________
+tests/test_contracts.py:36: in test_bad_ratio
+    with pytest.raises(ValueError):
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_invalid_image[model] ___________________________
+tests/test_contracts.py:40: in test_invalid_image
+    with pytest.raises(ValueError): api.letterbox(np.empty((0,0,3)))
+models/yolov9t/postprocess.py:10: in letterbox
+    r = 384 / max(h, w)
+E   ZeroDivisionError: division by zero
+_________________________ test_invalid_image[release] __________________________
+tests/test_contracts.py:40: in test_invalid_image
+    with pytest.raises(ValueError): api.letterbox(np.empty((0,0,3)))
+postprocessing/postprocess.py:10: in letterbox
+    r = 384 / max(h, w)
+E   ZeroDivisionError: division by zero
+______________________________ test_heads[model] _______________________________
+tests/test_contracts.py:49: in test_heads
+    with pytest.raises(ValueError): c(a)
+E   Failed: DID NOT RAISE <class 'ValueError'>
+_____________________________ test_heads[release] ______________________________
+tests/test_contracts.py:49: in test_heads
+    with pytest.raises(ValueError): c(a)
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________________ test_lane ___________________________________
+tests/test_contracts.py:60: in test_lane
+    with pytest.raises(ValueError): decode(a,0,480)
+E   Failed: DID NOT RAISE <class 'ValueError'>
+__________________________ test_kit_unknown_selection __________________________
+/p/tests/test_contracts.py:69: in test_kit_unknown_selection
+    with pytest.raises(ValueError): runpy.run_path(str(ROOT/'scripts/kit_test.py'),run_name='__main__')
+E   Failed: DID NOT RAISE <class 'ValueError'>
+___________________________ test_duplicate_manifest ____________________________
+/p/tests/test_contracts.py:77: in test_duplicate_manifest
+    with pytest.raises(ValueError): runpy.run_path(str(ROOT/'scripts/package.py'))
+E   Failed: DID NOT RAISE <class 'ValueError'>
+----------------------------- Captured stdout call -----------------------------
+DXM1-kit.tar.gz 923 4b99ba9b20ef0608a756f6e988579ebfd6490c30b7c142602f39acaafe807c45
+___________________________ test_missing_cpu_samples ___________________________
+/p/tests/test_contracts.py:86: in test_missing_cpu_samples
+    with pytest.raises((ValueError,FileNotFoundError)):
+E   Failed: DID NOT RAISE any of (<class 'ValueError'>, <class 'FileNotFoundError'>)
+___________________________ test_corrupt_dxnn[short] ___________________________
+tests/test_contracts.py:98: in test_corrupt_dxnn
+    with pytest.raises((ValueError,AssertionError)): verify.inspect(p)
+scripts/verify.py:7: in inspect
+    assert b[:4]==b'DXNN' and struct.unpack('<I',b[4:8])==(8,)
+E   struct.error: unpack requires a buffer of 4 bytes
+_______________________ test_corrupt_dxnn[unknown_hash] ________________________
+tests/test_contracts.py:98: in test_corrupt_dxnn
+    with pytest.raises((ValueError,AssertionError)): verify.inspect(p)
+scripts/verify.py:36: in inspect
+    run=next(q for q in sorted(P('logs').glob('*/run.json'),reverse=True) if json.loads(q.read_text()).get('sha256')==sha)
+E   StopIteration
+=============================== warnings summary ===============================
+tests/test_contracts.py::test_bad_ratio[model-0]
+  /p/models/yolov9t/postprocess.py:26: RuntimeWarning: divide by zero encountered in divide
+    filtered[:,1:5] = (filtered[:,1:5] - np.tile(padding,2)) / ratio
+
+tests/test_contracts.py::test_bad_ratio[release-0]
+  /p/postprocessing/postprocess.py:26: RuntimeWarning: divide by zero encountered in divide
+    filtered[:,1:5] = (filtered[:,1:5] - np.tile(padding,2)) / ratio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--------------------- generated xml file: /p/tests/red.xml ---------------------
+=========================== short test summary info ============================
+FAILED tests/test_contracts.py::test_resize[model-shape3] - cv2.error: OpenCV...
+FAILED tests/test_contracts.py::test_resize[release-shape3] - cv2.error: Open...
+FAILED tests/test_contracts.py::test_bad_ratio[model-0] - Failed: DID NOT RAI...
+FAILED tests/test_contracts.py::test_bad_ratio[model--1] - Failed: DID NOT RA...
+FAILED tests/test_contracts.py::test_bad_ratio[model-nan] - Failed: DID NOT R...
+FAILED tests/test_contracts.py::test_bad_ratio[model-inf] - Failed: DID NOT R...
+FAILED tests/test_contracts.py::test_bad_ratio[release-0] - Failed: DID NOT R...
+FAILED tests/test_contracts.py::test_bad_ratio[release--1] - Failed: DID NOT ...
+FAILED tests/test_contracts.py::test_bad_ratio[release-nan] - Failed: DID NOT...
+FAILED tests/test_contracts.py::test_bad_ratio[release-inf] - Failed: DID NOT...
+FAILED tests/test_contracts.py::test_invalid_image[model] - ZeroDivisionError...
+FAILED tests/test_contracts.py::test_invalid_image[release] - ZeroDivisionErr...
+FAILED tests/test_contracts.py::test_heads[model] - Failed: DID NOT RAISE <cl...
+FAILED tests/test_contracts.py::test_heads[release] - Failed: DID NOT RAISE <...
+FAILED tests/test_contracts.py::test_lane - Failed: DID NOT RAISE <class 'Val...
+FAILED tests/test_contracts.py::test_kit_unknown_selection - Failed: DID NOT ...
+FAILED tests/test_contracts.py::test_duplicate_manifest - Failed: DID NOT RAI...
+FAILED tests/test_contracts.py::test_missing_cpu_samples - Failed: DID NOT RA...
+FAILED tests/test_contracts.py::test_corrupt_dxnn[short] - struct.error: unpa...
+FAILED tests/test_contracts.py::test_corrupt_dxnn[unknown_hash] - StopIteration
+20 failed, 10 passed, 2 warnings in 5.26s

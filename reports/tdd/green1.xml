@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="30" time="4.312" timestamp="2026-12-28T18:35:24.553420+00:00" hostname="17510f926b3e"><testcase classname="tests.test_contracts" name="test_resize[model-shape0]" time="0.022" /><testcase classname="tests.test_contracts" name="test_resize[model-shape1]" time="0.005" /><testcase classname="tests.test_contracts" name="test_resize[model-shape2]" time="0.003" /><testcase classname="tests.test_contracts" name="test_resize[model-shape3]" time="0.002"><failure message="AssertionError: &#10;Arrays are not equal&#10;&#10;Mismatched elements: 3 / 3 (100%)&#10;Max absolute difference: 0.55294117&#10;Max relative difference: 0.55294117&#10; x: array([0.447059, 0.447059, 0.447059], dtype=float32)&#10; y: array([0, 0, 1])">tests/test_contracts.py:25: in test_resize
+    np.testing.assert_equal(t[0,:,192,192],[0,0,1])
+/usr/lib/python3.10/contextlib.py:79: in inner
+    return func(*args, **kwds)
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 3 / 3 (100%)
+E   Max absolute difference: 0.55294117
+E   Max relative difference: 0.55294117
+E    x: array([0.447059, 0.447059, 0.447059], dtype=float32)
+E    y: array([0, 0, 1])</failure></testcase><testcase classname="tests.test_contracts" name="test_resize[release-shape0]" time="0.002" /><testcase classname="tests.test_contracts" name="test_resize[release-shape1]" time="0.003" /><testcase classname="tests.test_contracts" name="test_resize[release-shape2]" time="0.002" /><testcase classname="tests.test_contracts" name="test_resize[release-shape3]" time="0.002"><failure message="AssertionError: &#10;Arrays are not equal&#10;&#10;Mismatched elements: 3 / 3 (100%)&#10;Max absolute difference: 0.55294117&#10;Max relative difference: 0.55294117&#10; x: array([0.447059, 0.447059, 0.447059], dtype=float32)&#10; y: array([0, 0, 1])">tests/test_contracts.py:25: in test_resize
+    np.testing.assert_equal(t[0,:,192,192],[0,0,1])
+/usr/lib/python3.10/contextlib.py:79: in inner
+    return func(*args, **kwds)
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 3 / 3 (100%)
+E   Max absolute difference: 0.55294117
+E   Max relative difference: 0.55294117
+E    x: array([0.447059, 0.447059, 0.447059], dtype=float32)
+E    y: array([0, 0, 1])</failure></testcase><testcase classname="tests.test_contracts" name="test_restore[model]" time="0.001" /><testcase classname="tests.test_contracts" name="test_restore[release]" time="0.000" /><testcase classname="tests.test_contracts" name="test_bad_ratio[model-0]" time="0.001" /><testcase classname="tests.test_contracts" name="test_bad_ratio[model--1]" time="0.000" /><testcase classname="tests.test_contracts" name="test_bad_ratio[model-nan]" time="0.000" /><testcase classname="tests.test_contracts" name="test_bad_ratio[model-inf]" time="0.001" /><testcase classname="tests.test_contracts" name="test_bad_ratio[release-0]" time="0.001" /><testcase classname="tests.test_contracts" name="test_bad_ratio[release--1]" time="0.000" /><testcase classname="tests.test_contracts" name="test_bad_ratio[release-nan]" time="0.001" /><testcase classname="tests.test_contracts" name="test_bad_ratio[release-inf]" time="0.001" /><testcase classname="tests.test_contracts" name="test_invalid_image[model]" time="0.000" /><testcase classname="tests.test_contracts" name="test_invalid_image[release]" time="0.000" /><testcase classname="tests.test_contracts" name="test_heads[model]" time="0.013" /><testcase classname="tests.test_contracts" name="test_heads[release]" time="0.009" /><testcase classname="tests.test_contracts" name="test_lane" time="0.001" /><testcase classname="tests.test_contracts" name="test_kit_unknown_selection" time="0.016" /><testcase classname="tests.test_contracts" name="test_duplicate_manifest" time="0.014" /><testcase classname="tests.test_contracts" name="test_missing_cpu_samples" time="3.211" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[bad_magic]" time="0.045" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[short]" time="0.041" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[truncated]" time="0.041" /><testcase classname="tests.test_contracts" name="test_corrupt_dxnn[unknown_hash]" time="0.056" /></testsuite></testsuites>

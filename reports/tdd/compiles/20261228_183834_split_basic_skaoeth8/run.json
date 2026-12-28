@@ -1,0 +1,21 @@
+{
+  "cmd": [
+    "dxcom",
+    "-m",
+    "onnx/yolov9t_license_plate_384_basic.onnx",
+    "-c",
+    "configs/yolov9t_license_plate_384_basic.json",
+    "-o",
+    "logs/20261228_183834_split_basic_skaoeth8",
+    "--opt_level",
+    "0"
+  ],
+  "source": "models/yolov9t/network.onnx",
+  "onnx_sha256": "25699efb44cc1a90e7e2d544760df11b92ffbd6f9c734e7bf3498dfe568b6237",
+  "calibration": 35,
+  "exit": 0,
+  "seconds": 75.755,
+  "peak_KiB_upper": 854780,
+  "bytes": 5616192,
+  "sha256": "cd902cfcbd0783be202cf9a4ab204b61810bfd9362be1089e417c501192e884a"
+}

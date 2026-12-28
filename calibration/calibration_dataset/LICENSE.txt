@@ -1,0 +1,17 @@
+Calibration images for the DX-Compiler examples
+================================================
+
+The 100 images in this directory (0.jpeg to 99.jpeg) come from the COCO 2017
+validation set (https://cocodataset.org). COCO records each of them as licensed
+by its Flickr author under the Creative Commons Attribution 2.0 Generic license
+(CC BY 2.0, https://creativecommons.org/licenses/by/2.0/).
+
+Attribution: CREDITS.csv lists, for every file, the title of the photo, the
+author's name and Flickr page, the photo's Flickr page, and the license. The
+original COCO file name and image ID are included for reference.
+
+Changes: the images are unmodified. Only the file names were changed (<n>.jpeg).
+No COCO annotations are included.
+
+DEEPX does not claim any rights in these images. The authors do not endorse
+DEEPX or its use of the images.

@@ -1,0 +1,137 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 344B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.3s
+
+#3 [1/4] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#3 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#3 sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 248B / 248B 0.2s done
+#3 sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 3.34MB / 3.34MB 0.6s done
+#3 sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 16.04MB / 16.04MB 0.9s done
+#3 sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 28.25MB / 28.25MB 1.7s done
+#3 extracting sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200 0.9s done
+#3 extracting sha256:c018e305cfbcb771f6746af547f204fe7a5ecb698edc25d859bdbfb30cb72f99 0.2s done
+#3 extracting sha256:f4644834a55281ef91e355dc9c3b17f28ddf5a19d9e7585b422537855136ee84 0.6s done
+#3 extracting sha256:0741e9ab4be08052b474be4751bfe2fba79de6cd78fce7f8f587ab026a77bab8 0.0s done
+#3 DONE 3.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [2/3] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.7.1+cpu torchvision==0.22.1+cpu
+#5 0.948 Looking in indexes: https://download.pytorch.org/whl/cpu
+#5 1.189 Collecting torch==2.7.1+cpu
+#5 1.305   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.7.1%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (27 kB)
+#5 1.401 Collecting torchvision==0.22.1+cpu
+#5 1.613   Downloading https://download-r2.pytorch.org/whl/cpu/torchvision-0.22.1%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+#5 1.684 Collecting filelock (from torch==2.7.1+cpu)
+#5 1.734   Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+#5 1.757 Collecting typing-extensions>=4.10.0 (from torch==2.7.1+cpu)
+#5 1.765   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#5 1.793 Collecting sympy>=1.13.3 (from torch==2.7.1+cpu)
+#5 1.802   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#5 1.847 Collecting networkx (from torch==2.7.1+cpu)
+#5 1.854   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+#5 1.867 Collecting jinja2 (from torch==2.7.1+cpu)
+#5 1.881   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#5 1.916 Collecting fsspec (from torch==2.7.1+cpu)
+#5 1.923   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#5 2.272 Collecting numpy (from torchvision==0.22.1+cpu)
+#5 2.281   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#5 2.563 Collecting pillow!=8.3.*,>=5.3.0 (from torchvision==0.22.1+cpu)
+#5 2.569   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#5 2.596 Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.7.1+cpu)
+#5 2.606   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#5 2.688 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.7.1+cpu)
+#5 2.699   Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#5 2.728 Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.7.1%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl (176.0 MB)
+#5 13.50    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 176.0/176.0 MB 19.9 MB/s eta 0:00:00
+#5 13.70 Downloading https://download-r2.pytorch.org/whl/cpu/torchvision-0.22.1%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl (2.0 MB)
+#5 13.79    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 24.2 MB/s eta 0:00:00
+#5 13.80 Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#5 14.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 21.5 MB/s eta 0:00:00
+#5 14.14 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#5 14.46    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 19.5 MB/s eta 0:00:00
+#5 14.47 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 14.47    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 22.2 MB/s eta 0:00:00
+#5 14.48 Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+#5 14.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 250.4/250.4 kB 21.6 MB/s eta 0:00:00
+#5 14.50 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#5 14.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 221.7/221.7 kB 15.2 MB/s eta 0:00:00
+#5 14.52 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#5 14.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 14.2 MB/s eta 0:00:00
+#5 14.54 Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+#5 14.66    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 18.0 MB/s eta 0:00:00
+#5 14.67 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+#5 15.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 20.8 MB/s eta 0:00:00
+#5 15.46 Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#5 15.47 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#5 15.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 22.6 MB/s eta 0:00:00
+#5 15.80 Installing collected packages: mpmath, typing-extensions, sympy, pillow, numpy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch, torchvision
+#5 27.62 Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 pillow-13.0.0 sympy-1.14.0 torch-2.7.1+cpu torchvision-0.22.1+cpu typing-extensions-4.16.0
+#5 27.62 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#5 DONE 29.3s
+
+#6 [3/3] RUN pip install --no-cache-dir numpy==1.26.4 onnx==1.17.0 onnxruntime==1.21.1
+#6 1.217 Collecting numpy==1.26.4
+#6 1.268   Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#6 1.281      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.0/61.0 kB 4.9 MB/s eta 0:00:00
+#6 1.336 Collecting onnx==1.17.0
+#6 1.348   Downloading onnx-1.17.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (16 kB)
+#6 1.411 Collecting onnxruntime==1.21.1
+#6 1.423   Downloading onnxruntime-1.21.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.5 kB)
+#6 1.538 Collecting protobuf>=3.20.2 (from onnx==1.17.0)
+#6 1.550   Downloading protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl.metadata (587 bytes)
+#6 1.570 Collecting coloredlogs (from onnxruntime==1.21.1)
+#6 1.579   Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+#6 1.593 Collecting flatbuffers (from onnxruntime==1.21.1)
+#6 1.605   Downloading flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+#6 1.610 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from onnxruntime==1.21.1) (26.4)
+#6 1.610 Requirement already satisfied: sympy in /usr/local/lib/python3.11/site-packages (from onnxruntime==1.21.1) (1.14.0)
+#6 1.634 Collecting humanfriendly>=9.1 (from coloredlogs->onnxruntime==1.21.1)
+#6 1.645   Downloading humanfriendly-10.1-py2.py3-none-any.whl.metadata (9.2 kB)
+#6 1.650 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.11/site-packages (from sympy->onnxruntime==1.21.1) (1.3.0)
+#6 1.669 Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+#6 2.827    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 13.5 MB/s eta 0:00:00
+#6 2.843 Downloading onnx-1.17.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.0 MB)
+#6 4.005    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.0/16.0 MB 14.2 MB/s eta 0:00:00
+#6 4.017 Downloading onnxruntime-1.21.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.0 MB)
+#6 5.131    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.0/16.0 MB 13.8 MB/s eta 0:00:00
+#6 5.141 Downloading protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl (360 kB)
+#6 5.161    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 360.7/360.7 kB 19.5 MB/s eta 0:00:00
+#6 5.170 Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+#6 5.175    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.0/46.0 kB 15.1 MB/s eta 0:00:00
+#6 5.185 Downloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+#6 5.197 Downloading humanfriendly-10.1-py2.py3-none-any.whl (86 kB)
+#6 5.205    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 86.9/86.9 kB 13.6 MB/s eta 0:00:00
+#6 5.383 Installing collected packages: flatbuffers, protobuf, numpy, humanfriendly, onnx, coloredlogs, onnxruntime
+#6 5.488   Attempting uninstall: numpy
+#6 5.490     Found existing installation: numpy 2.4.6
+#6 5.522     Uninstalling numpy-2.4.6:
+#6 5.929       Successfully uninstalled numpy-2.4.6
+#6 9.847 Successfully installed coloredlogs-15.0.1 flatbuffers-26.12.11 humanfriendly-10.1 numpy-1.26.4 onnx-1.17.0 onnxruntime-1.21.1 protobuf-7.37.1
+#6 9.847 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#6 9.919 
+#6 9.919 [notice] A new release of pip is available: 24.0 -> 26.3.1
+#6 9.919 [notice] To update, run: pip install --upgrade pip
+#6 DONE 10.2s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 16.6s done
+#7 exporting manifest sha256:7defb2c9bd3da676110809881177e2d6ad4fad393f071a63756bc8e56eaa17c6 0.0s done
+#7 exporting config sha256:00b74bf20904d63f7448532b38728c876a6d14232eacbc4f0fa9c141d84b0435 0.0s done
+#7 exporting attestation manifest sha256:ec66dde2430234e83bf61cd25c53300f35a9d134a7d36a2539d85aeb25bb7f50 0.0s done
+#7 exporting manifest list sha256:911b6053ebf3a0747f6fe65900d33896b131f173280047a421c0a2a2db1ce89c
+#7 exporting manifest list sha256:911b6053ebf3a0747f6fe65900d33896b131f173280047a421c0a2a2db1ce89c 0.0s done
+#7 naming to docker.io/library/dxnn-ufld:1 done
+#7 unpacking to docker.io/library/dxnn-ufld:1
+#7 unpacking to docker.io/library/dxnn-ufld:1 12.4s done
+#7 DONE 29.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/4b0lwxjgg70pws8up5eal0p2y

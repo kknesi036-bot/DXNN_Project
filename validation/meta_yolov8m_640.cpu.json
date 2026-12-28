@@ -1,0 +1,47 @@
+[
+  {
+    "sample": "models/meta_yolov8m/export/test_640_0.png",
+    "shape": [
+      1,
+      8,
+      8400
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/meta_yolov8m/export/test_640_1.png",
+    "shape": [
+      1,
+      8,
+      8400
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/meta_yolov8m/export/test_640_2.png",
+    "shape": [
+      1,
+      8,
+      8400
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/meta_yolov8m/export/test_640_3.png",
+    "shape": [
+      1,
+      8,
+      8400
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/meta_yolov8m/export/test_640_4.png",
+    "shape": [
+      1,
+      8,
+      8400
+    ],
+    "max_abs": 0.0
+  }
+]

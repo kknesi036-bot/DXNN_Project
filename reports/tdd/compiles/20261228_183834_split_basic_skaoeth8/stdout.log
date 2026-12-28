@@ -1,0 +1,15 @@
+[INFO] - 
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : onnx/yolov9t_license_plate_384_basic.onnx
+[INFO] -   Config File      : configs/yolov9t_license_plate_384_basic.json
+[INFO] -   Output Directory : logs/20261228_183834_split_basic_skaoeth8
+[INFO] - ================================================================================
+[INFO] - 
+[INFO] - Infection complete: Marked 3 MemoryOp(s) from NPU to CPU
+[INFO] - Final result: 1 NPU groups, 1 CPU groups
+[INFO] - Inserting preprocessing operations to NPU graph: 1 nodes added
+[INFO] - Added nodes: Div(x=255)
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim

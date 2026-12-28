@@ -1,0 +1,20 @@
+..............................F...................                       [100%]
+=================================== FAILURES ===================================
+____________________________ test_empty_cpu_filter _____________________________
+/p/tests/test_pipeline.py:17: in test_empty_cpu_filter
+    with pytest.raises(ValueError): run_py(monkeypatch,'cpu_test.py','missing')
+/p/tests/test_pipeline.py:12: in run_py
+    return runpy.run_path(str(script),run_name='__main__')
+/usr/lib/python3.10/runpy.py:289: in run_path
+    return _run_module_code(code, init_globals, run_name,
+/usr/lib/python3.10/runpy.py:96: in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+/usr/lib/python3.10/runpy.py:86: in _run_code
+    exec(code, run_globals)
+/p/scripts/cpu_test.py:5: in <module>
+    from postprocess import letterbox
+E   ImportError: cannot import name 'letterbox' from 'postprocess' (/p/models/ufld/postprocess.py)
+------------------- generated xml file: /p/tests/green2.xml --------------------
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_empty_cpu_filter - ImportError: cannot im...
+1 failed, 49 passed in 5.84s

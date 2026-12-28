@@ -1,0 +1,394 @@
+[0;93m2026-12-28 18:38:23.090774953 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Loading ONNX model:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:  25%|██▌       | 1/4 [00:00<00:01,  2.27step/s]Try to change opset and IR version to 21 and 10:  25%|██▌       | 1/4 [00:00<00:01,  2.27step/s]Try to change opset and IR version to 21 and 10:  50%|█████     | 2/4 [00:00<00:00,  3.15step/s]Running shape inference:  50%|█████     | 2/4 [00:00<00:00,  3.15step/s]                        Converting ONNX to Internal IR:  75%|███████▌  | 3/4 [00:00<00:00,  3.15step/s]                                                                               Compiling Model :   0%|          | 0.0/1.0 [00:00<?, ?model/s ]
+Running Surgeon:   0%|          | 0/3 [00:00<?, ?step/s][A
+                                                        [A
+Classifying nodes:   0%|          | 0/101 [00:00<?, ?node/s][A
+                                                            [A
+Partitioning graph:   0%|          | 0/3 [00:00<?, ?step/s][A
+Separating nodes:   0%|          | 0/3 [00:00<?, ?step/s]  [A
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 547.13step/s][A                                                               
+                                                                [ACompiling Model :  20%|██        | 0.2/1.0 [00:00<00:03,  4.09s/model ]
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 135.37step/s][A
+Setting up Group connections:  67%|██████▋   | 2/3 [00:00<00:00, 234.83step/s][A
+                                                                              [ACompiling Model :  30%|███       | 0.3/1.0 [00:00<00:01,  2.79s/model ]
+Quantizing graph:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=N/A][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:00<00:02,  1.00step/s, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:01<00:02,  1.00step/s]                     [A
+Running Calibration:  25%|██▌       | 1/4 [00:01<00:02,  1.00step/s]           [A
+
+Calibration:   0%|          | 0/100 [00:00<?, ?data/s][A[A
+
+Calibration:   4%|▍         | 4/100 [00:00<00:02, 36.08data/s][A[A
+
+Calibration:  13%|█▎        | 13/100 [00:00<00:01, 64.51data/s][A[A
+
+Calibration:  21%|██        | 21/100 [00:00<00:01, 68.92data/s][A[A
+
+Calibration:  29%|██▉       | 29/100 [00:00<00:01, 70.92data/s][A[A
+
+Calibration:  37%|███▋      | 37/100 [00:00<00:00, 70.55data/s][A[A
+
+Calibration:  45%|████▌     | 45/100 [00:00<00:00, 73.38data/s][A[A
+
+Calibration:  53%|█████▎    | 53/100 [00:00<00:00, 70.51data/s][A[A
+
+Calibration:  61%|██████    | 61/100 [00:00<00:00, 70.77data/s][A[A
+
+Calibration:  69%|██████▉   | 69/100 [00:01<00:00, 68.96data/s][A[A
+
+Calibration:  78%|███████▊  | 78/100 [00:01<00:00, 73.25data/s][A[A
+
+Calibration:  87%|████████▋ | 87/100 [00:01<00:00, 76.09data/s][A[A
+
+Calibration:  95%|█████████▌| 95/100 [00:01<00:00, 75.13data/s][A[A
+
+                                                               [A[A
+Running Calibration:  50%|█████     | 2/4 [00:02<00:02,  1.26s/step][A
+Extracting Quantization Parameters:  50%|█████     | 2/4 [00:02<00:02,  1.26s/step][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:02<00:01,  1.26s/step]             [A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:02<00:01,  1.26s/step, Current Graph=N/A][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:02<00:01,  1.26s/step, Current Graph=npu_0][A
+Quantizing NPU Graphs:  75%|███████▌  | 3/4 [00:02<00:01,  1.26s/step]                     [A
+                                                                      [ACompiling Model :  40%|████      | 0.4/1.0 [00:03<00:06, 10.36s/model ]
+Optimizing NPU models:   0%|          | 0/1 [00:00<?, ?model/s][A
+
+Optimizing graph:   0%|          | 0/4 [00:00<?, ?step/s][A[A
+
+Running initial node optimizer:   0%|          | 0/4 [00:00<?, ?step/s][A[A
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:00<00:00,  5.87step/s][A[A                                                                       
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:03<00:06, 10.36s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:00<00:00,  5.87step/s][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:00<?, ?model/s][A                                                                       
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:03<00:06, 10.36s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:00<00:00,  5.87step/s][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:00<?, ?model/s][A                                                                       
+
+                                                                               [A[A
+                                                               [ACompiling Model :  40%|████      | 0.4/1.0 [00:03<00:06, 10.36s/model ]
+
+Running initial node optimizer:  25%|██▌       | 1/4 [00:00<00:00,  5.87step/s][A[A
+Optimizing NPU models:   0%|          | 0/1 [00:00<?, ?model/s][A
+
+Change Ops to Internal Ops:  25%|██▌       | 1/4 [00:00<00:00,  5.87step/s]    [A[A
+
+Data Format Conversion for NPU:  50%|█████     | 2/4 [00:00<00:00,  5.87step/s][A[A
+
+Data Format Conversion for PPU:  75%|███████▌  | 3/4 [00:00<00:00,  5.87step/s][A[A
+
+Deciding Input Formats for NPU:  75%|███████▌  | 3/4 [00:00<00:00,  5.87step/s][A[A
+
+                                                                               [A[A
+Optimizing NPU models: 100%|██████████| 1/1 [00:00<00:00,  3.96model/s][A
+                                                                       [A
+Lowering for Backend:   0%|          | 0/1 [00:00<?, ?model/s][A
+                                                              [ACompiling Model :  70%|███████   | 0.7/1.0 [00:03<00:01,  4.87s/model ]
+Preparing Frontend IR:   0%|          | 0/234 [00:00<?, ?op/s][A
+Preparing Frontend IR:  19%|█▉        | 44/234 [00:00<00:00, 437.22op/s][A
+Preparing Frontend IR:  38%|███▊      | 88/234 [00:00<00:00, 408.18op/s][A
+Preparing Frontend IR:  55%|█████▌    | 129/234 [00:00<00:00, 408.88op/s][A
+Preparing Frontend IR:  73%|███████▎  | 171/234 [00:00<00:00, 412.27op/s][A
+Preparing Frontend IR:  91%|█████████ | 213/234 [00:00<00:00, 191.41op/s][A
+                                                                         [ACompiling Model :  73%|███████▎  | 0.7/1.0 [00:05<00:02,  8.88s/model ]
+Building layer attributes:   0%|          | 0/59 [00:00<?, ?layer/s][A
+                                                                    [A
+Building connections:   0%|          | 0/59 [00:00<?, ?connection/s][A
+                                                                    [A
+Build attributes:   0%|          | 0/59 [00:00<?, ?layer/s][A
+                                                           [A
+Searching for optimal schedule:   0%|          | 0/59 [00:00<?, ?it/s][ACompiling Model :  75%|███████▍  | 0.7/1.0 [00:05<00:02,  8.93s/model ]
+Searching for optimal schedule:  10%|█         | 6/59 [00:00<00:01, 35.32it/s][A
+Searching for optimal schedule:  22%|██▏       | 13/59 [00:00<00:00, 49.97it/s][ACompiling Model :  76%|███████▌  | 0.8/1.0 [00:05<00:02,  9.34s/model ]
+Searching for optimal schedule:  37%|███▋      | 22/59 [00:00<00:00, 61.61it/s][A
+Searching for optimal schedule:  54%|█████▍    | 32/59 [00:00<00:00, 74.25it/s][ACompiling Model :  77%|███████▋  | 0.8/1.0 [00:05<00:02,  9.73s/model ]
+Searching for optimal schedule:  69%|██████▉   | 41/59 [00:00<00:00, 77.22it/s][ACompiling Model :  78%|███████▊  | 0.8/1.0 [00:06<00:02, 10.13s/model ]
+Searching for optimal schedule:  83%|████████▎ | 49/59 [00:00<00:00, 64.63it/s][A
+                                                                               [A
+Memory Management:   0%|          | 0/59 [00:00<?, ?schedule/s][A
+Memory Management:   5%|▌         | 3/59 [00:00<00:02, 21.05schedule/s][A
+Memory Management:  10%|█         | 6/59 [00:00<00:03, 13.89schedule/s][A
+Memory Management:  15%|█▌        | 9/59 [00:00<00:02, 16.81schedule/s][A
+Memory Management:  20%|██        | 12/59 [00:00<00:02, 19.50schedule/s][A
+Memory Management:  27%|██▋       | 16/59 [00:00<00:01, 24.21schedule/s][A
+Memory Management:  32%|███▏      | 19/59 [00:00<00:01, 21.32schedule/s][A
+Memory Management:  41%|████      | 24/59 [00:01<00:01, 25.82schedule/s][A
+Memory Management:  47%|████▋     | 28/59 [00:01<00:01, 28.62schedule/s][A
+Memory Management:  56%|█████▌    | 33/59 [00:01<00:00, 30.65schedule/s][A
+Memory Management:  63%|██████▎   | 37/59 [00:01<00:00, 32.30schedule/s][A
+Memory Management:  69%|██████▉   | 41/59 [00:01<00:00, 29.46schedule/s][A
+Memory Management:  81%|████████▏ | 48/59 [00:01<00:00, 38.20schedule/s][A
+Memory Management:  92%|█████████▏| 54/59 [00:01<00:00, 43.51schedule/s][A
+                                                                        [ACompiling Model :  81%|████████▏ | 0.8/1.0 [00:08<00:04, 24.31s/model ]
+Processing datablocks:   0%|          | 0/59 [00:00<?, ?schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/4 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/3 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  31%|███       | 18/59 [00:00<00:00, 176.32schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  61%|██████    | 36/59 [00:00<00:00, 146.01schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+Processing datablocks:  88%|████████▊ | 52/59 [00:00<00:00, 149.30schedule/s][A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/2 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A[A
+
+                                                 [A[A
+                                                                             [A
+Processing:   0%|          | 0/1 [00:00<?, ?it/s][A
+                                                 [ACompiling Model :  84%|████████▎ | 0.8/1.0 [00:08<00:04, 24.78s/model ]
+Setting DMA Registers:   0%|          | 0/59 [00:00<?, ?schedule/s][A
+                                                                   [A
+Building RF data:   0%|          | 0/59 [00:00<?, ?schedule/s][A
+                                                              [A
+Generate Register Data:   0%|          | 0/59 [00:00<?, ?schedule/s][A
+                                                                    [A
+Saving outputs:   0%|          | 0/12 [00:00<?, ?step/s][A
+Creating directories:   0%|          | 0/12 [00:00<?, ?step/s][A
+Generating RMAP:   0%|          | 0/12 [00:00<?, ?step/s]     [A
+Generating RMAP:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s][A
+Writing RMAP:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+Generating RMAP meta info:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s][A
+Generating simulator info:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s][A
+Writing simulator info:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+Generating weights:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]    [A
+Writing weights:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+Generating dummy bit mask:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s][A
+Writing dummy bit mask:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+Generating PPU data:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+Writing PPU data:  17%|█▋        | 2/12 [00:00<00:00, 19.47step/s]   [A
+                                                                  [ACompiling Model : 100%|█████████▉| 1.0/1.0 [00:08<00:00,  9.00s/model ]

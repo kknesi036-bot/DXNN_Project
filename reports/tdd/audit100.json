@@ -1,0 +1,66 @@
+{
+  "previous_missing": {
+    "models/yolov9t/verify.py": [
+      [
+        61,
+        48
+      ]
+    ],
+    "scripts/compile.py": [
+      [
+        27,
+        -4
+      ]
+    ],
+    "scripts/cpu_test.py": [
+      [
+        20,
+        -12
+      ],
+      [
+        29,
+        -12
+      ],
+      [
+        47,
+        -12
+      ],
+      [
+        50,
+        -12
+      ]
+    ],
+    "scripts/kit_test.py": [
+      [
+        46,
+        43
+      ]
+    ]
+  },
+  "totals": {
+    "covered_lines": 637,
+    "num_statements": 637,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "num_branches": 188,
+    "num_partial_branches": 0,
+    "covered_branches": 188,
+    "missing_branches": 0
+  },
+  "dxnn_unchanged": {
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\dxnn\\meta_yolov8m_640.dxnn": "D5B14D81607F8D72B5BB8E9CEF77EDC733E8E372BF8D87C1D95A26B7AB72A76B",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\dxnn\\meta_yolov8m_768.dxnn": "4D5FDB07BD65E22E11F29F9D02DC6D40B6D0A82E4659A0223F221923F61B4B95",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\dxnn\\ufld_v1_culane_resnet18.dxnn": "7A0ED1B6B2093A301477AE99C5053ECD0EF82232F82E92D9F70625E74E797A64",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\dxnn\\yolov9t_license_plate_384.dxnn": "85906FBC661FCE307E48E905553FFC520200EE94B9E1743190461591ECCEDD49",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\postprocessing\\plate_fixed_heads.dxnn": "D1BFB3A22911AE887AD98733992F8C5630EABB060EC5B76CAEFD2DD86E37D7A7",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\validation\\basic\\meta_yolov8m_768.dxnn": "4D5FDB07BD65E22E11F29F9D02DC6D40B6D0A82E4659A0223F221923F61B4B95",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_181546_sample\\MobileNetV2-1.dxnn": "90152C28AA59A3DF8EA9A7298901473C9B5C8278BE9B5F50A4D15E05B2C7DAB8",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_181556_original\\yolov9t_license_plate_384_original.dxnn": "85906FBC661FCE307E48E905553FFC520200EE94B9E1743190461591ECCEDD49",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_181937_640\\meta_yolov8m_640.dxnn": "D5B14D81607F8D72B5BB8E9CEF77EDC733E8E372BF8D87C1D95A26B7AB72A76B",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_182005_ufld\\ufld_v1_culane_resnet18.dxnn": "7A0ED1B6B2093A301477AE99C5053ECD0EF82232F82E92D9F70625E74E797A64",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_182044_768_basic\\meta_yolov8m_768_basic.dxnn": "4D5FDB07BD65E22E11F29F9D02DC6D40B6D0A82E4659A0223F221923F61B4B95",
+    "C:\\Users\\kknes\\Documents\\Codex\\2026-12-29\\new-chat-8\\outputs\\DXNN_Project\\logs\\20261228_182418_split_basic\\yolov9t_license_plate_384_basic.dxnn": "D1BFB3A22911AE887AD98733992F8C5630EABB060EC5B76CAEFD2DD86E37D7A7"
+  }
+}

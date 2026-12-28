@@ -1,0 +1,35 @@
+usage: dxcom [-h] [-m MODEL_PATH] [-c CONFIG_PATH] [-o OUTPUT_DIR] [-v]
+             [--gen_log] [--aggressive_partitioning]
+             [--compile_input_nodes COMPILE_INPUT_NODES]
+             [--compile_output_nodes COMPILE_OUTPUT_NODES] [--opt_level {0,1}]
+             [--float64_calibration]
+
+DeepX Compiler CLI.
+
+options:
+  -h, --help            show this help message and exit
+  -m MODEL_PATH, --model_path MODEL_PATH
+                        Path to the ONNX Model file (*.onnx). [Required for
+                        compilation]
+  -c CONFIG_PATH, --config_path CONFIG_PATH
+                        Path to the Model Configuration JSON file (*.json).
+                        [Required for compilation]
+  -o OUTPUT_DIR, --output_dir OUTPUT_DIR
+                        Directory to save the compiled model data. [Required
+                        for compilation]
+  -v, --version         Print compiler module version and exit.
+  --gen_log             Collect all logs into the compiler.log file in the
+                        output directory.
+  --aggressive_partitioning
+                        Enable aggressive partitioning to maximize operations
+                        executed on NPU.
+  --compile_input_nodes COMPILE_INPUT_NODES
+                        Comma-separated list of node names to compile from
+  --compile_output_nodes COMPILE_OUTPUT_NODES
+                        Comma-separated list of node names to compile up to
+  --opt_level {0,1}     Optimization level (0-1). Higher levels improve model
+                        performance (lower latency) but increase compilation
+                        time. Default: 1
+  --float64_calibration
+                        Use float64 precision during calibration for cross-CPU
+                        determinism

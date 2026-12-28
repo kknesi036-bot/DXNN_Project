@@ -1,0 +1,132 @@
+{
+  "original": {
+    "bytes": 178147972,
+    "sha256": "7cb18e128fda9f7f6be36a338dd8e7a2a948ce2a03dad878f0e651409b4a5b51"
+  },
+  "onnx": {
+    "bytes": 178080856,
+    "sha256": "91a9c8364ffd2ec86cd0ca0f43552fbe4da1eb5880590e5da2130ca1525e6a77"
+  },
+  "parameters": 44522192,
+  "ops": {
+    "Conv": 21,
+    "Relu": 18,
+    "MaxPool": 1,
+    "Add": 8,
+    "Constant": 2,
+    "Reshape": 2,
+    "Gemm": 2
+  },
+  "macs": {
+    "/model/conv1/Conv": 541900800,
+    "/model/layer1/layer1.0/conv1/Conv": 530841600,
+    "/model/layer1/layer1.0/conv2/Conv": 530841600,
+    "/model/layer1/layer1.1/conv1/Conv": 530841600,
+    "/model/layer1/layer1.1/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/conv1/Conv": 265420800,
+    "/model/layer2/layer2.0/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer2/layer2.1/conv1/Conv": 530841600,
+    "/model/layer2/layer2.1/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/conv1/Conv": 265420800,
+    "/model/layer3/layer3.0/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer3/layer3.1/conv1/Conv": 530841600,
+    "/model/layer3/layer3.1/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/conv1/Conv": 265420800,
+    "/model/layer4/layer4.0/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer4/layer4.1/conv1/Conv": 530841600,
+    "/model/layer4/layer4.1/conv2/Conv": 530841600,
+    "/pool/Conv": 921600,
+    "/cls/cls.0/Gemm": 3686400,
+    "/cls/cls.2/Gemm": 29638656
+  },
+  "total_mac": 8361824256,
+  "images": {
+    "CarND-Advanced-Lane-Lines-straight_lines1.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.427428959592362e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-straight_lines2.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 5.481982725541457e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test1.jpg": {
+      "max_abs": 6.198883056640625e-06,
+      "mean_abs": 5.343530347090564e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test2.jpg": {
+      "max_abs": 1.0013580322265625e-05,
+      "mean_abs": 7.263922157108027e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test3.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.81909603170061e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test4.jpg": {
+      "max_abs": 4.76837158203125e-06,
+      "mean_abs": 3.6480125231719285e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test5.jpg": {
+      "max_abs": 7.152557373046875e-06,
+      "mean_abs": 7.228106824186398e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test6.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.295231630952912e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.989038527332013e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteRight.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 8.137953386722074e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.207733693168848e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve2.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 4.8478466396773e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowLeft.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.118452008900931e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-whiteCarLaneSwitch.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 4.741682175790629e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    }
+  }
+}

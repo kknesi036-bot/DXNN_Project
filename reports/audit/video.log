@@ -1,0 +1,107 @@
+Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/tmp/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+same_signal_two_vehicles [1, 1, 0, 0]
+class3_only [0, 0, 0, 0]
+ultralytics ['im = im[..., ::-1].transpose((0, 3, 1, 2))  # BGR to RGB, BHWC to BCHW, (n, 3, h, w)']
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+The FPS of the model is 0.00
+missing_video AttributeError 'NoneType' object has no attribute 'release'
+input ([1920.0, 1080.0, 30.0], 30)
+Loading models/meta_yolov8m/export/meta_yolov8m_640.onnx for ONNX Runtime inference...
+Preferring ONNX Runtime AzureExecutionProvider
+WARNING ⚠️ Metadata not found for 'model=models/meta_yolov8m/export/meta_yolov8m_640.onnx'
+
+0: 640x640 1 class2, 908.1ms
+Speed: 2.2ms preprocess, 908.1ms inference, 199.6ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 784.9ms
+Speed: 1.0ms preprocess, 784.9ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 698.0ms
+Speed: 1.2ms preprocess, 698.0ms inference, 0.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 794.7ms
+Speed: 105.0ms preprocess, 794.7ms inference, 2.3ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 699.0ms
+Speed: 1.5ms preprocess, 699.0ms inference, 198.8ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 692.9ms
+Speed: 0.9ms preprocess, 692.9ms inference, 202.8ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 777.8ms
+Speed: 1.0ms preprocess, 777.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 698.1ms
+Speed: 109.9ms preprocess, 698.1ms inference, 196.1ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 687.8ms
+Speed: 1.0ms preprocess, 687.8ms inference, 194.5ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 684.5ms
+Speed: 1.1ms preprocess, 684.5ms inference, 0.8ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 695.7ms
+Speed: 2.8ms preprocess, 695.7ms inference, 204.5ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 683.1ms
+Speed: 1.1ms preprocess, 683.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 794.6ms
+Speed: 101.6ms preprocess, 794.6ms inference, 197.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 898.9ms
+Speed: 0.9ms preprocess, 898.9ms inference, 188.3ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 595.8ms
+Speed: 0.9ms preprocess, 595.8ms inference, 194.8ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 790.1ms
+Speed: 1.0ms preprocess, 790.1ms inference, 2.6ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 798.4ms
+Speed: 99.6ms preprocess, 798.4ms inference, 196.1ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 794.4ms
+Speed: 1.0ms preprocess, 794.4ms inference, 222.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 1151.6ms
+Speed: 1.0ms preprocess, 1151.6ms inference, 205.7ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 678.3ms
+Speed: 1.0ms preprocess, 678.3ms inference, 1.0ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 795.0ms
+Speed: 96.2ms preprocess, 795.0ms inference, 0.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 998.8ms
+Speed: 100.7ms preprocess, 998.8ms inference, 195.7ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 589.2ms
+Speed: 1.0ms preprocess, 589.2ms inference, 88.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 680.0ms
+Speed: 107.2ms preprocess, 680.0ms inference, 111.6ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 703.4ms
+Speed: 1.0ms preprocess, 703.4ms inference, 211.9ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 670.2ms
+Speed: 1.0ms preprocess, 670.2ms inference, 0.8ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 (no detections), 704.9ms
+Speed: 183.1ms preprocess, 704.9ms inference, 101.3ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class0, 2 class2s, 901.5ms
+Speed: 90.7ms preprocess, 901.5ms inference, 89.3ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 2 class2s, 702.9ms
+Speed: 0.9ms preprocess, 702.9ms inference, 208.6ms postprocess per image at shape (1, 3, 640, 640)
+
+0: 640x640 1 class2, 682.3ms
+Speed: 1.0ms preprocess, 682.3ms inference, 193.5ms postprocess per image at shape (1, 3, 640, 640)
+The FPS of the model is 0.96
+wall_seconds 31.175272851000045 output ([1920.0, 1080.0, 30.0], 30)
+float boxes,top scores,after int 7 [0.9534246921539307, 0.8840469121932983, 0.8808753490447998, 0.33932194113731384] [0, 0, 0, 0]
+float boxes,top scores,after int 3 [0.9536981582641602, 0.5711252689361572, 0.25450772047042847] [0, 0, 0]

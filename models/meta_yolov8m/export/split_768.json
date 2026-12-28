@@ -1,0 +1,111 @@
+{
+  "boundary": {
+    "/model.22/cv2.0/cv2.0.2/Conv_output_0": [
+      1,
+      64,
+      96,
+      96
+    ],
+    "/model.22/cv3.0/cv3.0.2/Conv_output_0": [
+      1,
+      4,
+      96,
+      96
+    ],
+    "/model.22/cv2.1/cv2.1.2/Conv_output_0": [
+      1,
+      64,
+      48,
+      48
+    ],
+    "/model.22/cv3.1/cv3.1.2/Conv_output_0": [
+      1,
+      4,
+      48,
+      48
+    ],
+    "/model.22/cv2.2/cv2.2.2/Conv_output_0": [
+      1,
+      64,
+      24,
+      24
+    ],
+    "/model.22/cv3.2/cv3.2.2/Conv_output_0": [
+      1,
+      4,
+      24,
+      24
+    ]
+  },
+  "raw": {
+    "bytes": 103458303,
+    "sha256": "70c20ebb2bf06507e3a3ef5a4212e62190a50d799565a5f38fe2f8113a468e51",
+    "ops": {
+      "Conv": 83,
+      "Sigmoid": 77,
+      "Mul": 93,
+      "Shape": 8,
+      "Constant": 50,
+      "Gather": 8,
+      "Add": 20,
+      "Div": 8,
+      "Slice": 16,
+      "Concat": 13,
+      "MaxPool": 3,
+      "Resize": 2
+    }
+  },
+  "cpu": {
+    "bytes": 250555,
+    "sha256": "cebb837f0b7dd08d36c5b9245d546462ca197e4dd0742fd4fea57bbb97aad67c",
+    "ops": {
+      "Concat": 6,
+      "Constant": 16,
+      "Reshape": 5,
+      "Split": 1,
+      "Transpose": 1,
+      "Softmax": 1,
+      "Conv": 1,
+      "Shape": 1,
+      "Gather": 1,
+      "Add": 3,
+      "Div": 2,
+      "Mul": 3,
+      "Slice": 2,
+      "Sub": 2,
+      "Sigmoid": 1
+    }
+  },
+  "tests": [
+    {
+      "index": 0,
+      "xywh_max": 0.0,
+      "score_max": 0.0,
+      "mae": 0.0
+    },
+    {
+      "index": 1,
+      "xywh_max": 0.0,
+      "score_max": 0.0,
+      "mae": 0.0
+    },
+    {
+      "index": 2,
+      "xywh_max": 0.0,
+      "score_max": 0.0,
+      "mae": 0.0
+    },
+    {
+      "index": 3,
+      "xywh_max": 0.0,
+      "score_max": 0.0,
+      "mae": 0.0
+    },
+    {
+      "index": 4,
+      "xywh_max": 0.0,
+      "score_max": 0.0,
+      "mae": 0.0
+    }
+  ]
+}

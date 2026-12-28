@@ -1,0 +1,266 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 548B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 56B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#4 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#4 DONE 0.0s
+
+#5 [3/4] RUN pip install --no-cache-dir torch==2.7.1+cpu torchvision==0.22.1+cpu --index-url https://download.pytorch.org/whl/cpu
+#5 CACHED
+
+#6 [2/4] RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [4/4] RUN pip install --no-cache-dir ultralytics==8.3.27 numpy==1.26.4 opencv-python==4.11.0.86 onnx==1.17.0 onnxruntime==1.20.1
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:63169eeae95b51e0666ceb4c4412d889b511b0c77f39a87d0d29bc91d7abb038 done
+#8 exporting config sha256:5e52a8796983b0a5dc06f0b4972f7f0ac4f0b3212a05515732a47305b8a5910e done
+#8 exporting attestation manifest sha256:868d6f3353effbf5f1a088d680fd2995b40ebc881f2febd258381e2d3c5d56e5
+#8 exporting attestation manifest sha256:868d6f3353effbf5f1a088d680fd2995b40ebc881f2febd258381e2d3c5d56e5 0.0s done
+#8 exporting manifest list sha256:bc1d1613572803f95607a28c4c7d472a4c2fc73045751a673a443d54e6d04269 0.0s done
+#8 naming to docker.io/library/dxnn-meta:8.3.27-tdd done
+#8 unpacking to docker.io/library/dxnn-meta:8.3.27-tdd 0.0s done
+#8 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/rlpmuzcelzpiuxktv0ysecjhn
+PASS meta_yolov8m/run.ps1
+PASS meta_yolov8m/split.ps1
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 344B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#4 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#4 DONE 0.0s
+
+#5 [2/3] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.7.1+cpu torchvision==0.22.1+cpu
+#5 CACHED
+
+#6 [3/3] RUN pip install --no-cache-dir numpy==1.26.4 onnx==1.17.0 onnxruntime==1.21.1
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:7defb2c9bd3da676110809881177e2d6ad4fad393f071a63756bc8e56eaa17c6 done
+#7 exporting config sha256:00b74bf20904d63f7448532b38728c876a6d14232eacbc4f0fa9c141d84b0435 done
+#7 exporting attestation manifest sha256:34478e25f983f087a7424525022269916a7e9a855a6412ae6c58cc0cb43569f2
+#7 exporting attestation manifest sha256:34478e25f983f087a7424525022269916a7e9a855a6412ae6c58cc0cb43569f2 0.0s done
+#7 exporting manifest list sha256:603a6006ea37ddd74944d2946e62ae41924266971a6ae1510b55940db557d602 0.0s done
+#7 naming to docker.io/library/dxnn-ufld:1-tdd done
+#7 unpacking to docker.io/library/dxnn-ufld:1-tdd 0.0s done
+#7 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/s05vp4cub3wg30u2mw4hqro0y
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+<All keys matched successfully>
+{
+  "original": {
+    "bytes": 178147972,
+    "sha256": "7cb18e128fda9f7f6be36a338dd8e7a2a948ce2a03dad878f0e651409b4a5b51"
+  },
+  "onnx": {
+    "bytes": 178080856,
+    "sha256": "91a9c8364ffd2ec86cd0ca0f43552fbe4da1eb5880590e5da2130ca1525e6a77"
+  },
+  "parameters": 44522192,
+  "ops": {
+    "Conv": 21,
+    "Relu": 18,
+    "MaxPool": 1,
+    "Add": 8,
+    "Constant": 2,
+    "Reshape": 2,
+    "Gemm": 2
+  },
+  "macs": {
+    "/model/conv1/Conv": 541900800,
+    "/model/layer1/layer1.0/conv1/Conv": 530841600,
+    "/model/layer1/layer1.0/conv2/Conv": 530841600,
+    "/model/layer1/layer1.1/conv1/Conv": 530841600,
+    "/model/layer1/layer1.1/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/conv1/Conv": 265420800,
+    "/model/layer2/layer2.0/conv2/Conv": 530841600,
+    "/model/layer2/layer2.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer2/layer2.1/conv1/Conv": 530841600,
+    "/model/layer2/layer2.1/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/conv1/Conv": 265420800,
+    "/model/layer3/layer3.0/conv2/Conv": 530841600,
+    "/model/layer3/layer3.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer3/layer3.1/conv1/Conv": 530841600,
+    "/model/layer3/layer3.1/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/conv1/Conv": 265420800,
+    "/model/layer4/layer4.0/conv2/Conv": 530841600,
+    "/model/layer4/layer4.0/downsample/downsample.0/Conv": 29491200,
+    "/model/layer4/layer4.1/conv1/Conv": 530841600,
+    "/model/layer4/layer4.1/conv2/Conv": 530841600,
+    "/pool/Conv": 921600,
+    "/cls/cls.0/Gemm": 3686400,
+    "/cls/cls.2/Gemm": 29638656
+  },
+  "total_mac": 8361824256,
+  "images": {
+    "CarND-Advanced-Lane-Lines-straight_lines1.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.427428959592362e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-straight_lines2.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 5.481982725541457e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test1.jpg": {
+      "max_abs": 6.198883056640625e-06,
+      "mean_abs": 5.343530347090564e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test2.jpg": {
+      "max_abs": 1.0013580322265625e-05,
+      "mean_abs": 7.263922157108027e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test3.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.81909603170061e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test4.jpg": {
+      "max_abs": 4.76837158203125e-06,
+      "mean_abs": 3.6480125231719285e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test5.jpg": {
+      "max_abs": 7.152557373046875e-06,
+      "mean_abs": 7.228106824186398e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-Advanced-Lane-Lines-test6.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.295231630952912e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.989038527332013e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidWhiteRight.jpg": {
+      "max_abs": 9.5367431640625e-06,
+      "mean_abs": 8.137953386722074e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 5.207733693168848e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowCurve2.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 4.8478466396773e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-solidYellowLeft.jpg": {
+      "max_abs": 6.67572021484375e-06,
+      "mean_abs": 5.118452008900931e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    },
+    "CarND-LaneLines-P1-whiteCarLaneSwitch.jpg": {
+      "max_abs": 7.62939453125e-06,
+      "mean_abs": 4.741682175790629e-07,
+      "argmax_diff": 0,
+      "points_equal": true
+    }
+  }
+}
+PASS ufld/run.ps1
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 193B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+#4 resolve docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d 0.0s done
+#4 DONE 0.0s
+
+#5 [2/3] RUN pip install --no-cache-dir numpy==1.26.4 onnx==1.17.0 onnxruntime==1.22.1 opencv-python-headless==4.11.0.86
+#5 CACHED
+
+#6 [3/3] WORKDIR /project
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:6172daadf4b32dab883b2a6c1b344dd51589bbc49e9e6ccf7a875c32e9e2c89f done
+#7 exporting config sha256:4c3035d392bce33e305f8f72db2f43a3bd3b8b51ff5bb44223a714e9141dff77 done
+#7 exporting attestation manifest sha256:cf6aa0098a1071bc9a72087442782a97e7cda70456517b5ef377b5ce3d27825d
+#7 exporting attestation manifest sha256:cf6aa0098a1071bc9a72087442782a97e7cda70456517b5ef377b5ce3d27825d 0.0s done
+#7 exporting manifest list sha256:031c9edb8dff42da82b50882daae2f251751280dde6f918b3f3b28d1215a0d67 0.0s done
+#7 naming to docker.io/library/dxnn-plate:1-tdd done
+#7 unpacking to docker.io/library/dxnn-plate:1-tdd 0.0s done
+#7 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/gqqaotxwgpynbktluz6peoae4
+{'original': {'bytes': 7771218, 'sha256': '888397b96d761c89db40bc9c305838e8652660f5e282c2cadebbe8d2951a77a8', 'producer': 'pytorch', 'version': '2.3.1', 'opset': 17, 'inputs': {'images': ['FLOAT, 1x3x384x384', [1, 3, 384, 384]]}, 'outputs': {'output0': ['FLOAT, batchx7', ['batch', 7]]}, 'ops': Counter({'Conv': 186, 'Mul': 182, 'Sigmoid': 180, 'Add': 46, 'Concat': 35, 'Slice': 21, 'AveragePool': 5, 'Reshape': 5, 'Gather': 5, 'MaxPool': 3, 'Transpose': 3, 'Cast': 3, 'Flatten': 3, 'Resize': 2, 'Split': 2, 'Sub': 2, 'Unsqueeze': 2, 'Softmax': 1, 'Div': 1, 'MatMul': 1, 'ReduceMax': 1, 'ArgMax': 1, 'Squeeze': 1, 'NonMaxSuppression': 1}), 'macs': 1274602752}, 'network': {'bytes': 7723838, 'sha256': '25699efb44cc1a90e7e2d544760df11b92ffbd6f9c734e7bf3498dfe568b6237', 'producer': 'onnx.utils.extract_model', 'version': '', 'opset': 17, 'inputs': {'images': ['FLOAT, 1x3x384x384', [1, 3, 384, 384]]}, 'outputs': {'/model/model.22/Concat_output_0': ['FLOAT, 1x65x48x48', [1, 65, 48, 48]], '/model/model.22/Concat_1_output_0': ['FLOAT, 1x65x24x24', [1, 65, 24, 24]], '/model/model.22/Concat_2_output_0': ['FLOAT, 1x65x12x12', [1, 65, 12, 12]]}, 'ops': Counter({'Conv': 185, 'Sigmoid': 179, 'Mul': 179, 'Add': 42, 'Concat': 30, 'Slice': 16, 'AveragePool': 5, 'MaxPool': 3, 'Resize': 2}), 'macs': 1274360832}, 'postprocess': {'bytes': 48121, 'sha256': 'f4c5cd289d7da0edb95f03c4df27fb9005d5cd5cecc52f81c6c935f2e06629a1', 'producer': 'onnx.utils.extract_model', 'version': '', 'opset': 17, 'inputs': {'/model/model.22/Concat_output_0': ['FLOAT, 1x65x48x48', [1, 65, 48, 48]], '/model/model.22/Concat_1_output_0': ['FLOAT, 1x65x24x24', [1, 65, 24, 24]], '/model/model.22/Concat_2_output_0': ['FLOAT, 1x65x12x12', [1, 65, 12, 12]]}, 'outputs': {'output0': ['FLOAT, batchx7', ['batch', 7]]}, 'ops': Counter({'Reshape': 5, 'Concat': 5, 'Slice': 5, 'Gather': 5, 'Add': 4, 'Transpose': 3, 'Mul': 3, 'Cast': 3, 'Flatten': 3, 'Split': 2, 'Sub': 2, 'Unsqueeze': 2, 'Softmax': 1, 'Conv': 1, 'Div': 1, 'Sigmoid': 1, 'MatMul': 1, 'ReduceMax': 1, 'ArgMax': 1, 'Squeeze': 1, 'NonMaxSuppression': 1}), 'macs': 241920}, 'NMS': {'/end2end/Constant_24_output_0': [100], '/end2end/Constant_25_output_0': [0.44999998807907104], '/end2end/Constant_26_output_0': [0.0010000000474974513]}}
+73 0.0 35
+PASS yolov9t/reproduce.ps1
+CarND-Advanced-Lane-Lines-straight_lines1.jpg [6, 12, 12, 5]
+CarND-Advanced-Lane-Lines-straight_lines2.jpg [0, 13, 13, 6]
+CarND-Advanced-Lane-Lines-test1.jpg [0, 8, 11, 0]
+CarND-Advanced-Lane-Lines-test2.jpg [4, 12, 12, 4]
+CarND-Advanced-Lane-Lines-test3.jpg [12, 12, 12, 0]
+CarND-Advanced-Lane-Lines-test4.jpg [0, 8, 9, 3]
+CarND-Advanced-Lane-Lines-test5.jpg [0, 5, 12, 3]
+CarND-Advanced-Lane-Lines-test6.jpg [6, 12, 12, 6]
+CarND-LaneLines-P1-solidWhiteCurve.jpg [0, 13, 13, 4]
+CarND-LaneLines-P1-solidWhiteRight.jpg [0, 13, 13, 6]
+CarND-LaneLines-P1-solidYellowCurve.jpg [0, 12, 12, 0]
+CarND-LaneLines-P1-solidYellowCurve2.jpg [6, 13, 12, 0]
+CarND-LaneLines-P1-solidYellowLeft.jpg [0, 13, 13, 0]
+CarND-LaneLines-P1-whiteCarLaneSwitch.jpg [7, 13, 12, 3]
+PASS check_postprocess

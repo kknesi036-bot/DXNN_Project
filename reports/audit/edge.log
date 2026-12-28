@@ -1,0 +1,24 @@
+2026-12-28 18:59:02.120967776 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"
+lane last grid (1926, 1075)
+all equal logits lane lengths [18, 18, 18, 18]
+padding box restore [[0.0, 50.0, -320.0, 450.0, 180.0, 0.0, 0.949999988079071]] negative-index crop size (0, 1920, 3)
+ufld 실기 출력 (1, 201, 18, 4) FP32 기준 (1, 201, 18, 4)
+Argmax 일치율 0.0
+최대 절대차 1000.0
+ufld compare returned without failure
+meta 실기 출력 (1, 8, 8400) FP32 기준 (1, 8, 8400)
+좌표 평균 절대차 250.25 점수 평균 절대차 0.0
+최대 절대차 1000.0
+meta compare returned without failure
+yolo 실기 출력 (0, 7) FP32 기준 (1, 7)
+FP32 점수 0.25 이상 [[ 0.    1.    1.   20.   20.    0.    0.95]]
+실기 점수 0.25 이상 []
+no detections vs one positive: compare returned without failure
+meta_yolov8m_640 bytes 1228800 shapes [([1, 640, 640, 3], 'UINT8')] user_samples 84 embedded 100
+meta_yolov8m_768 bytes 1769472 shapes [([1, 768, 768, 3], 'UINT8')] user_samples 84 embedded 100
+ufld_v1_culane_resnet18 bytes 691200 shapes [([1, 288, 800, 3], 'UINT8')] user_samples 14 embedded 100
+yolov9t_license_plate_384 bytes 442368 shapes [([1, 384, 384, 3], 'UINT8')] user_samples 35 embedded 100
+['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_185902_original_tmp8vyty']
+{'cmd': ['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_185902_original_tmp8vyty'], 'source': 'models/yolov9t/original.onnx', 'onnx_sha256': 'f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d', 'calibration': 1, 'exit': 0, 'seconds': 0.0, 'peak_KiB_upper': 0, 'bytes': 9008, 'sha256': '1028ac2cb552aa4472f554d8f7a43a35e6e366de8e5ce5bb101a507dd4824d92'}
+invalid DXNN header only: published before validation 9008
+subsequent verifier rejected JSONDecodeError

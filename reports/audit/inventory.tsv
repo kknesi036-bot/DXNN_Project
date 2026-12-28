@@ -1,0 +1,82 @@
+﻿경로	분류	행수	SHA256	정의
+docker\Dockerfile	환경	8	8034ab9a01085abc950f2f2a62b84e47d766486711528c199f44086450e84f46	
+docker\Dockerfile.ort	환경	10	f845e8b7326eafeceed814fdb4a270cbfe6fd20c70321a1e9785581ee7065cf3	
+docker\Dockerfile.rt	환경	7	fd92455c7f00c23d8e278f0b195ec14895427ee803a000bcb862a89f0a60e2fa	
+models\meta_yolov8m\Dockerfile	환경	5	e65cbf04f005d96ca12e52daf7e81fa0b7e7765688b3d19f877a3884582bf2df	
+models\meta_yolov8m\download.ps1	자체 도구	9	1569b5ed4eae4e970dbfbc8e8dbd2e5b6ede5fda123f2c1f332e06efd624e928	
+models\meta_yolov8m\export.py	자체 도구	83	f5c17907867e931e38e3109457cc3210c79670f89f9d5029c3cdcca5ba3c2068	save@10, describe@12, macs@15, measure@17
+models\meta_yolov8m\postprocessing_latest.py	외부 Meta	210	ccf4f0ae1a00ff9e2e74bc7a949079fd87c7227bdc6fa97c3a28833e3f4cc7c1	angle_orientation@14, main@184, __init__@18, preprosses@22, bbox_iou@35, find_center@52, overlapped_boxes@56, split_and_assign@84, process_video@115, visualize@145, draw_box@147
+models\meta_yolov8m\run.ps1	자체 도구	9	22c10a8c732adc1cba7bed2db409b4d1812b11ef2fb868e15f3c56efbfe57644	
+models\meta_yolov8m\split.ps1	자체 도구	5	b9be1af2ed6ee7d92ef252f2cad66b2ce656baef071e89171d3cef567d6ce148	
+models\meta_yolov8m\split.py	자체 도구	42	84c2911d4f1b4402d167509181a78e0675e7ea29cb0c9438444a1d4a9c89301b	session@9, describe@11
+models\ufld\check_postprocess.py	자체 도구	17	0d5a56d07899130d937ea2ae3ccc8bb41b88d7d4f63bdc2f0287c338ec5ac51c	
+models\ufld\Dockerfile	환경	4	2eee549fe1188366b0fc043f6a245907c01054484d5d5b55c202bdc70dd1f228	
+models\ufld\export.py	자체 도구	57	2a26160c0a984d34d0314c9ef2e9346bf79bc209ffc1aefaa90d19f5db970806	decode@20, sample@27, info@36
+models\ufld\postprocess.py	자체 도구	22	d700fe1a9787ab25bb86b59eb8e53355dfe075eefc29917f8ce56d0ab1010ee2	decode@6
+models\ufld\roads.ps1	자체 도구	15	1b98265f7d6ab5e4aeca30f59c0af0f7a54f6f8934302e5eae78542ccd2a8da7	
+models\ufld\run.ps1	자체 도구	21	3bb6a1b8f850d56321d2243950023b9153739c24dda595ceb814623fa43f9393	
+models\ufld\source\configs\culane.py	외부 UFLD	45	dad55b21c00e1c532fda7b114f000d29edf572653dad5ffdb487fcdd375d41cd	
+models\ufld\source\configs\tusimple.py	외부 UFLD	42	23bd71b390a934b9570207bd2b52077b30706b6cac2923fddc80070ac4f5ff6a	
+models\ufld\source\cpp\build.sh	외부 UFLD	6	b8e7afc71dcd91fc9ce679bd90dd1dd42aa41192f0efb17e33f728d8559c913f	
+models\ufld\source\cpp\src\main.cpp	외부 UFLD	183	14cedecd7303eacccd38708a30d720222462b536001138d3e9e43a1159c7a026	
+models\ufld\source\data\constant.py	외부 UFLD	11	d6bb01ccd5a0ab095ab6ff782f9d8fb44a5686511a75250f851f1258485a26ae	
+models\ufld\source\data\dataloader.py	외부 UFLD	109	61650ff03680a8ffd3456d4654b133c31c1f67098fc4f939380d8dcbd35ea022	get_train_loader@9, get_test_loader@59, SeqDistributedSampler@80, __init__@86, __iter__@88
+models\ufld\source\data\dataset.py	외부 UFLD	165	c484ef718913291becc7bd3d2515c1ec386a374eb86d06cacadd22813f51ccd2	loader_func@10, LaneTestDataset@14, LaneClsDataset@38, __init__@15, __getitem__@24, __len__@34, __init__@39, __getitem__@58, __len__@96, _grid_pts@99, _get_index@112
+models\ufld\source\data\mytransforms.py	외부 UFLD	167	a8219ea09c970e8b80ece97ffe71f871bbfa9e7a514c1080e5a10e7f5514c08f	Compose2@12, FreeScale@25, FreeScaleMask@32, Scale@38, RandomRotate@60, DeNormalize@84, MaskToTensor@95, find_start_pos@100, RandomLROffsetLABEL@117, RandomUDoffsetLABEL@143, __init__@13, __call__@16, __init__@26, __call__@29, __init__@33, __call__@35, __init__@39, __call__@42, __init__@66, __call__@69, __init__@85, __call__@89, __call__@96, __init__@118, __call__@120, __init__@144, __call__@146
+models\ufld\source\demo.py	외부 UFLD	93	8d3a72c704ba157aa92908e1a4028e5d2b6b8bf543cac429617027f13a52cea1	
+models\ufld\source\evaluation\culane\calTotal.m	외부 UFLD	23	43ecea3353c1c7f30ff1db315ce6f5d0a60377a33a493afcb3047dcac6a937a8	
+models\ufld\source\evaluation\culane\getopt\getopt.c	외부 UFLD	51	c245e7290f31032136c57f8a41a73057a3b61e35f6cf4b47b17381064fad3541	
+models\ufld\source\evaluation\culane\getopt\getopt.h	외부 UFLD	36	18b550db2c133d1f1a33da9214c88278d2fc2cc569db63078650e3f3a191fc6a	
+models\ufld\source\evaluation\culane\include\counter.hpp	외부 UFLD	47	a88e7228e3e26afcb484cf4d21428afc73b3ac285c0ea14e3082e9531c5c3e09	
+models\ufld\source\evaluation\culane\include\hungarianGraph.hpp	외부 UFLD	71	61c9a898b2db5eba7b78d16def9faf65a048b15ef6a23e06973606441a7ef2fe	
+models\ufld\source\evaluation\culane\include\lane_compare.hpp	외부 UFLD	37	3066f6794fe444827f2074de0deffd84136f8b86c4198f9e4b92f0f904d66e36	
+models\ufld\source\evaluation\culane\include\spline.hpp	외부 UFLD	28	e84fc28769859fa0d225380220d0e9f84a4057be3b05f64d3b36bbe4d9020f58	
+models\ufld\source\evaluation\culane\Makefile	외부 UFLD	50	702b0c962f15ad0c57bfa73a397b922307f20b899ce167546329b1f30ef851f6	
+models\ufld\source\evaluation\culane\run-full.sh	외부 UFLD	37	7be35ed48bb2bd343506065c4c83149c07677c2c3a1eba4a148ec7002b09f1d0	
+models\ufld\source\evaluation\culane\run-lite.sh	외부 UFLD	12	98e5363fdc2906fedc2fd88fd31bc710c93bf266e04df1d97c78ede958e90042	
+models\ufld\source\evaluation\culane\src\counter.cpp	외부 UFLD	134	0cdf115c635067c9ea9369e411ef80e76048724765b13f4ae6a4e5bb6c50c9df	
+models\ufld\source\evaluation\culane\src\evaluate.cpp	외부 UFLD	302	45f4abb5f90139e53884353392601a99bbe0f20be15e2a2db958b4e8f1d5a0a1	
+models\ufld\source\evaluation\culane\src\lane_compare.cpp	외부 UFLD	73	a8e43b36a235cb554e77927afc8a51d7ab59eafeb4e155b064a97f1be332c663	
+models\ufld\source\evaluation\culane\src\spline.cpp	외부 UFLD	178	79398d3d9e8dd512c1bb477041dbc704cebcdc761072166c620cc88b169443af	
+models\ufld\source\evaluation\eval_wrapper.py	외부 UFLD	238	c94698f097d65b39d29f22df96c7acd1be70a2cc1a2dd495262f867e5770bf30	generate_lines@9, run_test@47, generate_tusimple_lines@64, run_test_tusimple@85, combine_tusimple_test@110, eval_lane@132, read_helper@166, call_culane_eval@175
+models\ufld\source\evaluation\tusimple\lane.py	외부 UFLD	101	f4913872bf3e320eb2c3226c080ed4da70239e02a5bce559ae266555032d902c	LaneEval@6, get_angle@12, line_accuracy@23, bench@29, bench_one_submit@56
+models\ufld\source\export.py	외부 UFLD	47	749437b5faf2650991bada70c4435d8a9bfe86b305508e701e9212127b29b7f5	
+models\ufld\source\launch_training.sh	외부 UFLD	7	af7d5ce792bfa0d2371f8a635385a36b7698d8b8c03c5817c224851e217afcac	
+models\ufld\source\model\backbone.py	외부 UFLD	56	da778ae3724cc1e57b013b5b72a2fe244de165bde4fb4bb567e0ef48721eda3e	vgg16bn@5, resnet@14, __init__@6, forward@12, __init__@15, forward@47
+models\ufld\source\model\model.py	외부 UFLD	120	1a32af42f843e2e8a45aaa7b274bae88ff534984a3e46697946f35e138e65794	conv_bn_relu@5, parsingNet@18, initialize_weights@98, real_init_weights@101, __init__@6, forward@13, __init__@19, forward@73
+models\ufld\source\scripts\convert_tusimple.py	외부 UFLD	155	ecd46fbfff3828244462b9a6db343bc18c619bbe2e8bd75775bdc1c09b07765e	calc_k@9, draw@23, get_tusimple_list@38, generate_segmentation_and_train_list@66, get_args@136
+models\ufld\source\speed_real.py	외부 UFLD	153	1ecbdfcc7a319d7916aba250461518da55f0ff495a544f3a74563a5347a5b419	resize@19, test_practical_without_readtime@24, test_practical@61, test_theoretical@112
+models\ufld\source\speed_simple.py	외부 UFLD	32	fc32a024e81c3603ba5535bc554da885a23a3d46580843cf1f80f9e766fc568d	
+models\ufld\source\test.py	외부 UFLD	48	80c02f7fb73f1c3e81528249eff0d46f5788e6d4f5d6c6ce0262c51a2d747641	
+models\ufld\source\train.py	외부 UFLD	154	6d9b460d802204cefa2a1e25ca0a3e897e43b3c6ac1e8c384e97d8b6a26ae681	inference@17, resolve_val_data@30, calc_loss@37, train@55
+models\ufld\source\utils\common.py	외부 UFLD	117	6b670b600bb2a25338f98dce2e690b3840afc8a83e903739ee9cbc4b71ba4f54	str2bool@7, get_args@17, merge_config@51, save_model@66, cp_projects@77, get_work_dir@104, get_logger@110
+models\ufld\source\utils\config.py	외부 UFLD	352	b2a57d2752f1b932cf9cb5fe97f739a6ea0b984b6a9f9bfe87cc9e2b023b8fa9	ConfigDict@17, add_args@35, Config@54, DictAction@323, __missing__@19, __getattr__@22, _file2dict@78, _merge_a_into_b@140, fromfile@159, auto_argparser@164, __init__@176, filename@195, text@199, pretty_text@203, __repr__@264, __len__@267, __getattr__@270, __getitem__@273, __setattr__@276, __setitem__@281, __iter__@286, dump@289, merge_from_dict@294, _parse_int_float_bool@331, __call__@344, _indent@207, _format_basic_types@217, _format_list@227, _format_dict@240
+models\ufld\source\utils\dist_utils.py	외부 UFLD	173	60e75d9fb29c1a67582ff949d7c8a1905f380a561769d3ff6aa8dbed0f09a476	get_world_size@6, to_python_float@14, get_rank@21, is_main_process@29, can_log@33, dist_print@37, synchronize@42, dist_cat_reduce_tensor@56, dist_sum_reduce_tensor@71, dist_mean_reduce_tensor@83, all_gather@89, DistSummaryWriter@135, dist_tqdm@168, __init__@136, add_scalar@140, add_figure@144, add_graph@148, add_histogram@152, add_image@156, close@160
+models\ufld\source\utils\factory.py	외부 UFLD	129	9a3039e704aeb0595cee92a306e0e5e74f80211dd413bdebe3341572abf28801	get_optimizer@8, get_scheduler@19, get_loss_dict@28, get_metric_dict@47, MultiStepLR@66, CosineAnnealingLR@103, __init__@67, step@78, __init__@104, step@114
+models\ufld\source\utils\loss.py	외부 UFLD	74	b90090cb608c3fc538d98940c4786652241125d48d8a98ec77fe68dbd87c9944	OhemCELoss@7, SoftmaxFocalLoss@26, ParsingRelationLoss@40, ParsingRelationDis@54, __init__@8, forward@15, __init__@27, forward@32, __init__@41, forward@43, __init__@55, forward@59
+models\ufld\source\utils\metrics.py	외부 UFLD	103	b7338f08ad43e00c4b0449affd5d61a495b96d7eaad3a0d67454cfcdfb4bdd21	converter@5, fast_hist@9, Metric_mIoU@15, MultiLabelAcc@39, AccTopk@54, update_metrics@75, reset_metrics@82, __init__@16, update@19, reset@24, get_miou@26, get_acc@33, get@37, __init__@40, reset@43, update@46, get_acc@50, get@52, __init__@55, reset@60, update@63, get@70
+models\yolov9t\Dockerfile	환경	3	172012660f6b4639f5fa0499252dc50bd57d0c568ace59545f00623d56dccd71	
+models\yolov9t\download.ps1	자체 도구	14	869a34895ba323081b7093d1b028ed88a0d34c1e1ed364615f65308e0fa555c4	
+models\yolov9t\postprocess.py	자체 도구	60	51a9cbc34ff95a61a7e90e6b707c21386c18ec9ad49d28ae01ef611f862cee2f	letterbox@8, tensor@21, restore@25, session@34, PlateCPU@40, __init__@41, __call__@44
+models\yolov9t\reproduce.ps1	자체 도구	11	cdebe7d6637eb6560c8b3e9e6cab0549320ba443d8f15d98169ba486075500c7	
+models\yolov9t\verify.py	자체 도구	65	d6b02b6a6f249ed2ccbf2b277adb3e4449c4eae6313641fffc6070cd1619e80b	summary@5, compare@39
+postprocessing\postprocess.py	자체 도구	60	51a9cbc34ff95a61a7e90e6b707c21386c18ec9ad49d28ae01ef611f862cee2f	letterbox@8, tensor@21, restore@25, session@34, PlateCPU@40, __init__@41, __call__@44
+scripts\check_split.py	자체 도구	31	90e1ce562ab592e81e9a71a912242bcb940cb2d4b0ac2d7edf34a01b727f064d	
+scripts\compile.py	자체 도구	71	12e264240d6b73b67bc0b8a7fc913bf2467cc91b36f53571667be76e7c4062d5	sha@3, run@4
+scripts\cpu_test.py	자체 도구	58	d60ad5b23db68d51a58c8ac3630753be0bb5ed2c451041b58849b6067bd0e587	session@10, test@12
+scripts\kit_test.py	자체 도구	48	f309aecbbfc0a6aa9dc668deed2746a15e1f144119658617ef3b40d1009aa8fa	compare@5, run@18
+scripts\package.py	자체 도구	20	6bd1b8a357b88130d54542daea035efddc08e05dfcd4a2c0f2c47a87272187ac	
+scripts\parse.sh	자체 도구	8	1fd689ef3b533c616653c55148f8c9f735a679f2efc87aaaad42603f09efab5a	
+scripts\rebuild.ps1	자체 도구	47	5ee8507a18bebacd3b3a994e13bb8186769ff1e44126177271a84832d6a853fe	
+scripts\report.py	자체 도구	24	2e1cdffd4ad5608a9ed3f49c2b97bc682c52731576fe671522e636365a235260	
+scripts\verify.py	자체 도구	50	cf34b1042855cad63cf5e67259ddb2a113bfc625567c4988200b0960504a1ce5	digest@4, inspect@5, part@12, validate@16
+tests\export-tests.ps1	시험	24	04bdc85af41ff1cf38b13e11d1aa7bfaacc543884555eaedf69e8493022c8f72	
+tests\measure.py	시험	34	96263d469c89556ffe81c90a47c7f68143d6e68987e5f4c8e251747588beb3a8	
+tests\run.ps1	시험	46	e8aa434d6673b85d3029dc082977fc2f6ae0dc16f0acdb64d016c80ad68cfcfc	
+tests\test_contracts.py	시험	100	6a0390b8c17daab76228148d772d05ab2fdf85233ca00166649beb2b187efe74	api@14, test_resize@18, test_restore@27, test_bad_ratio@35, test_invalid_image@39, test_heads@42, test_lane@51, test_kit_unknown_selection@64, test_duplicate_manifest@71, test_missing_cpu_samples@80, test_corrupt_dxnn@90
+tests\test_integrity.py	시험	44	cc9beb9e09b94ba07a27b37ffc7534bf5afd8c28c844241ea87cfc9eda0f429c	test_integrity@10
+tests\test_models.py	시험	52	d81efac52706f2911404908635e3d8558885c8b64b60f085e4baa75e7f7ed3c2	test_checkpoint@12, test_meta@16, test_lane_model@27, test_plate_model@33, test_real_compile@41
+tests\test_output_routing.py	시험	46	e32b02484aae70887a0e70e4789cc065dea5b702a11a59d50a9c711e5ffe616e	test_compiler_destination@13, replay@30
+tests\test_pipeline.py	시험	144	225dc03948c25523ef7bc9dc5b7c198ada9aac74cf99720b532d5dfdaa847008	run_py@8, test_empty_cpu_filter@14, test_no_compiler_target@19, test_optimized_verify@24, test_package_hash_in_optimized_mode@29, test_compiler@43, test_kit_double@75, test_ufld_compile_config@107, test_corrupt_header_fields@128, test_bad_bundle_hash@138, fake@53, Engine@86, fake@116, __init__@87, get_input_size@88, get_output_tensors_info@89, run@90
+tests\test_remaining.py	시험	133	6cb8562985b3cbb7d1050a296f12d1600f7453d6ff89b4710a92554b3632906f	execute@22, test_no_detection_in_plate_crop@29, test_no_calibration_images@55, graph@68, test_invalid_cpu_graph@83, test_run_only_selected_model@109, Reference@38, Network@41, fixture_inspect@98, Engine@120, run@39, run@42, __init__@121, get_input_size@124, get_output_tensors_info@125, run@126
+tests\windows.ps1	시험	72	5b016210feca6ae94ab9d577d52f8bc3fd45fedc2be6a580a185912ae2510b71	

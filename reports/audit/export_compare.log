@@ -1,0 +1,4 @@
+models/meta_yolov8m/export/meta_yolov8m_640.onnx True
+models/meta_yolov8m/export/meta_yolov8m_768.onnx True
+models/ufld/result/ufld_v1_culane_resnet18.onnx True
+models/yolov9t/network.onnx True

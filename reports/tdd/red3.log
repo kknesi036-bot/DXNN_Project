@@ -1,0 +1,24 @@
+..............................................................F..        [100%]
+=================================== FAILURES ===================================
+___________________________ test_ufld_compile_config ___________________________
+/p/tests/test_pipeline.py:125: in test_ufld_compile_config
+    run_py(monkeypatch,'compile.py','ufld')
+/p/tests/test_pipeline.py:12: in run_py
+    return runpy.run_path(str(script),run_name='__main__')
+/usr/lib/python3.10/runpy.py:289: in run_path
+    return _run_module_code(code, init_globals, run_name,
+/usr/lib/python3.10/runpy.py:96: in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+/usr/lib/python3.10/runpy.py:86: in _run_code
+    exec(code, run_globals)
+/p/scripts/compile.py:67: in <module>
+    if not run(k):
+/p/scripts/compile.py:21: in run
+    target.mkdir(exist_ok=True)
+/usr/lib/python3.10/pathlib.py:1175: in mkdir
+    self._accessor.mkdir(self, mode)
+E   FileNotFoundError: [Errno 2] No such file or directory: 'calibration/ufld_800x288'
+-------------------- generated xml file: /p/tests/green.xml --------------------
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_ufld_compile_config - FileNotFoundError: ...
+1 failed, 64 passed in 11.03s

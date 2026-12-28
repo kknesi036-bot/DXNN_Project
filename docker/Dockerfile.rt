@@ -1,0 +1,7 @@
+FROM ubuntu:22.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update -qq && apt-get install -y --no-install-recommends build-essential cmake git libfmt-dev libspdlog-dev libncurses-dev pkg-config ca-certificates
+COPY . /rt
+WORKDIR /rt
+RUN cmake -B build -DUSE_ORT=OFF -DUSE_SERVICE=OFF -DUSE_PYTHON=OFF -DUSE_DXRT_TEST=OFF -DCMAKE_BUILD_TYPE=Release && cmake --build build --target parse_model -j4 && find /rt -name parse_model -type f -exec ln -s {} /usr/local/bin/parse_model \;
+WORKDIR /p

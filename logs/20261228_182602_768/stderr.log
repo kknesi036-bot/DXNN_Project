@@ -1,0 +1,22 @@
+[0;93m2026-12-28 18:26:03.358716243 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Loading ONNX model:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:   0%|          | 0/4 [00:00<?, ?step/s]Loading ONNX model and Validating:  25%|██▌       | 1/4 [00:02<00:08,  2.70s/step]Try to change opset and IR version to 21 and 10:  25%|██▌       | 1/4 [00:02<00:08,  2.70s/step]Try to change opset and IR version to 21 and 10:  50%|█████     | 2/4 [00:03<00:02,  1.47s/step]Running shape inference:  50%|█████     | 2/4 [00:03<00:02,  1.47s/step]                        Running shape inference:  75%|███████▌  | 3/4 [00:03<00:00,  1.05step/s]Converting ONNX to Internal IR:  75%|███████▌  | 3/4 [00:03<00:00,  1.05step/s]                                                                               Compiling Model :   0%|          | 0.0/1.0 [00:00<?, ?model/s ]
+Running Surgeon:   0%|          | 0/3 [00:00<?, ?step/s][A
+                                                        [A
+Classifying nodes:   0%|          | 0/231 [00:00<?, ?node/s][A
+                                                            [A                                                               Compiling Model :  20%|██        | 0.2/1.0 [00:03<00:14, 17.58s/model ]
+Partitioning graph:   0%|          | 0/3 [00:00<?, ?step/s][A
+Separating nodes:   0%|          | 0/3 [00:00<?, ?step/s]  [A
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 605.85step/s][A                                                                       
+                                                                [ACompiling Model :  20%|██        | 0.2/1.0 [00:03<00:14, 17.62s/model ]
+Grouping nodes:  33%|███▎      | 1/3 [00:00<00:00, 142.61step/s][A
+Setting up Group connections:  67%|██████▋   | 2/3 [00:00<00:00, 250.78step/s][A
+                                                                              [ACompiling Model :  30%|███       | 0.3/1.0 [00:03<00:08, 12.02s/model ]
+Quantizing graph:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=N/A][A
+Finding Quantization Positions:   0%|          | 0/4 [00:00<?, ?step/s, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:03<00:09,  3.27s/step, Current Graph=npu_0][A
+Finding Quantization Positions:  25%|██▌       | 1/4 [00:03<00:09,  3.27s/step]                     [A
+Running Calibration:  25%|██▌       | 1/4 [00:03<00:09,  3.27s/step]           [A
+
+Calibration:   0%|          | 0/100 [00:00<?, ?data/s][A[A

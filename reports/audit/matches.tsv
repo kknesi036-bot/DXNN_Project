@@ -1,0 +1,66 @@
+﻿구분	분류	파일	행	코드
+실행	환경	docker/Dockerfile.ort	8	RUN cmake -B build -DUSE_ORT=ON -DUSE_SERVICE=OFF -DUSE_PYTHON=OFF -DUSE_DXRT_TEST=OFF -DCMAKE_BUILD_TYPE=Release && cmake --build build --target parse_model -j4 && find /rt -name parse_model -type f -exec ln -s {} /usr/local/bin/parse_model \;
+실행	환경	docker/Dockerfile.rt	6	RUN cmake -B build -DUSE_ORT=OFF -DUSE_SERVICE=OFF -DUSE_PYTHON=OFF -DUSE_DXRT_TEST=OFF -DCMAKE_BUILD_TYPE=Release && cmake --build build --target parse_model -j4 && find /rt -name parse_model -type f -exec ln -s {} /usr/local/bin/parse_model \;
+실행	자체 도구	models/meta_yolov8m/export.py	74	pred=session.run(None,{'images':t.numpy()})[0]
+영상	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	117	cap = cv2.VideoCapture(video_path)
+저장	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	118	fourcc = cv2.VideoWriter_fourcc(*'mp4v')
+영상	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	123	ret, frame = cap.read()
+저장	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	135	out = cv2.VideoWriter(output_path, fourcc, cap.get(cv2.CAP_PROP_FPS), (frame.shape[1], frame.shape[0]))
+속도	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	140	fps = count / elapsed_time if elapsed_time > 0 else 0
+속도	외부 Meta	models/meta_yolov8m/postprocessing_latest.py	141	print(f"The FPS of the model is {fps:.2f}")
+실행	자체 도구	models/meta_yolov8m/split.py	33	ref=f.run(None,{'images':x})[0]
+실행	자체 도구	models/meta_yolov8m/split.py	34	logits=r.run(list(boundary),{'images':x})
+실행	자체 도구	models/meta_yolov8m/split.py	35	y=d.run(None,dict(zip(boundary,logits)))[0]
+실행	자체 도구	models/ufld/check_postprocess.py	14	logits=session.run(None,{'images':pre(img)[None].numpy()})[0]
+실행	자체 도구	models/ufld/export.py	50	b=session.run(None,{'images':x.numpy()})[0]
+영상	외부 UFLD	models/ufld/source/cpp/src/main.cpp	156	VideoCapture cap("/data/video/dout.mp4");
+저장	외부 UFLD	models/ufld/source/demo.py	60	fourcc = cv2.VideoWriter_fourcc(*'MJPG')
+저장	외부 UFLD	models/ufld/source/demo.py	62	vout = cv2.VideoWriter(split[:-3]+'avi', fourcc , 30.0, (img_w, img_h))
+영상	외부 UFLD	models/ufld/source/speed_real.py	21	cap.set(3,x)
+영상	외부 UFLD	models/ufld/source/speed_real.py	22	cap.set(4,y)
+영상	외부 UFLD	models/ufld/source/speed_real.py	27	_,img = cap.read()
+영상	외부 UFLD	models/ufld/source/speed_real.py	38	_,img = cap.read()
+속도	외부 UFLD	models/ufld/source/speed_real.py	52	print('\taverage fps:',1 / np.mean(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	55	# print('fastest fps:',1 / min(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	58	# print('slowest fps:',1 / max(t_all))
+영상	외부 UFLD	models/ufld/source/speed_real.py	64	_,img = cap.read()
+영상	외부 UFLD	models/ufld/source/speed_real.py	81	_,img = cap.read()
+속도	외부 UFLD	models/ufld/source/speed_real.py	100	print('\taverage fps:',1 / np.mean(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	106	# print('fastest fps:',1 / min(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	109	# print('slowest fps:',1 / max(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	125	print('\taverage fps:',1 / np.mean(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	128	# print('fastest fps:',1 / min(t_all))
+속도	외부 UFLD	models/ufld/source/speed_real.py	131	# print('slowest fps:',1 / max(t_all))
+영상	외부 UFLD	models/ufld/source/speed_real.py	138	#cap = cv2.VideoCapture("video.mp4") #uncommen to activate a video input
+영상	외부 UFLD	models/ufld/source/speed_real.py	139	cap = cv2.VideoCapture(0) #uncommen to activate a camera imput
+속도	외부 UFLD	models/ufld/source/speed_simple.py	26	print('average fps:',1 / np.mean(t_all))
+속도	외부 UFLD	models/ufld/source/speed_simple.py	29	print('fastest fps:',1 / min(t_all))
+속도	외부 UFLD	models/ufld/source/speed_simple.py	32	print('slowest fps:',1 / max(t_all))
+영상	외부 UFLD	models/ufld/source/utils/common.py	80	ign = fp.read()
+영상	외부 UFLD	models/ufld/source/utils/config.py	109	cfg_text += f.read()
+영상	외부 UFLD	models/ufld/source/utils/config.py	189	text = f.read()
+실행	자체 도구	models/yolov9t/postprocess.py	60	return self.tail.run(None,feed)[0]
+실행	자체 도구	models/yolov9t/verify.py	41	expected = ref.run(None,{'images':x})[0]
+실행	자체 도구	models/yolov9t/verify.py	42	actual = tail(net.run(None,{'images':x}))
+실행	자체 도구	postprocessing/postprocess.py	60	return self.tail.run(None,feed)[0]
+실행	자체 도구	scripts/check_split.py	23	ref,*middle=base.run(None,{'images':x})
+실행	자체 도구	scripts/check_split.py	24	heads=cpu.run(None,dict(zip(inputs,middle)))
+속도	자체 도구	scripts/compile.py	43	start=time.monotonic()
+실행	자체 도구	scripts/compile.py	45	info['exit']=subprocess.run(cmd,stdout=a,stderr=b).returncode
+속도	자체 도구	scripts/compile.py	46	info.update(seconds=round(time.monotonic()-start,3),peak_KiB_upper=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+실행	자체 도구	scripts/cpu_test.py	44	y,*ins=full.run(None,{'images':x.transpose(2,0,1)[None]})
+실행	자체 도구	scripts/cpu_test.py	46	z=cpu.run(None,dict(zip(names,ins)))[0]
+실행	자체 도구	scripts/kit_test.py	19	from dx_engine import InferenceEngine,InferenceOption
+실행	자체 도구	scripts/kit_test.py	22	ie=InferenceEngine(str(path),opt)
+속도	자체 도구	scripts/kit_test.py	27	start=time.perf_counter()
+실행	자체 도구	scripts/kit_test.py	28	outputs=ie.run([data])
+속도	자체 도구	scripts/kit_test.py	29	print('첫 동기 호출 ms',(time.perf_counter()-start)*1000)
+영상	자체 도구	scripts/package.py	19	if not (t.extractfile(f.as_posix()).read()==f.read_bytes()): raise ValueError("압축 파일의 내용이 원본과 다릅니다")
+실행	자체 도구	scripts/rebuild.ps1	22	$runtime=Join-Path $root '../../work/dxrt'
+영상	시험	tests/measure.py	16	data.read()
+실행	시험	tests/test_pipeline.py	26	r=subprocess.run([sys.executable,'-O',str(ROOT/'scripts/verify.py')],cwd=tmp_path,capture_output=True)
+실행	시험	tests/test_pipeline.py	39	r=subprocess.run([sys.executable,'-O',str(ROOT/'scripts/package.py')],cwd=tmp_path,capture_output=True)
+실행	시험	tests/test_pipeline.py	96	monkeypatch.setitem(sys.modules,'dx_engine',types.SimpleNamespace(InferenceEngine=Engine,InferenceOption=types.SimpleNamespace))
+실행	시험	tests/test_remaining.py	127	monkeypatch.setitem(sys.modules,'dx_engine',types.SimpleNamespace(
+실행	시험	tests/test_remaining.py	128	InferenceEngine=Engine,InferenceOption=types.SimpleNamespace))
+실행	시험	tests/windows.ps1	6	New-Item -Type Directory -Force "$proj/scripts","$proj/docker","$proj/models/ufld","$proj/models/meta_yolov8m","$proj/models/yolov9t","$proj/dxnn","$proj/validation/basic","$base/work/dxrt" | Out-Null

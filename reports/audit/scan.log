@@ -1,0 +1,16 @@
+81 Counter({'외부 UFLD': 40, '자체 도구': 24, '시험': 10, '환경': 6, '외부 Meta': 1}) Counter({'실행': 27, '속도': 18, '영상': 16, '저장': 4})
+Counter({'실행': 19, '속도': 4, '영상': 1})
+python 46
+DXM1-kit-tested.tar.gz 16 ['scripts/kit_test.py']
+scripts/kit_test.py identical True
+dxnn/meta_yolov8m_640.dxnn identical True
+dxnn/meta_yolov8m_768.dxnn identical True
+dxnn/ufld_v1_culane_resnet18.dxnn identical True
+dxnn/yolov9t_license_plate_384.dxnn identical True
+DXM1-kit.tar.gz 16 ['scripts/kit_test.py']
+scripts/kit_test.py identical False
+dxnn/meta_yolov8m_640.dxnn identical True
+dxnn/meta_yolov8m_768.dxnn identical True
+dxnn/ufld_v1_culane_resnet18.dxnn identical True
+dxnn/yolov9t_license_plate_384.dxnn identical True
+train zip Counter({'.txt': 117, '.jpg': 115, '': 9, '.cache': 1})

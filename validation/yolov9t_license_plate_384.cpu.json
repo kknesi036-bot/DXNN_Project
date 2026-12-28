@@ -1,0 +1,290 @@
+[
+  {
+    "sample": "models/yolov9t/samples/1.jpg",
+    "shape": [
+      10,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/10.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/11.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/12.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/13.jpg",
+    "shape": [
+      4,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/14.jpg",
+    "shape": [
+      5,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/15.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/16.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/17.jpg",
+    "shape": [
+      5,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/18.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/19.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/2.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/20.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/21.jpg",
+    "shape": [
+      8,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/22.jpg",
+    "shape": [
+      5,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/23.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/24.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/25.jpg",
+    "shape": [
+      6,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/26.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/27.jpg",
+    "shape": [
+      2,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/28.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/29.jpg",
+    "shape": [
+      4,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/3.jpg",
+    "shape": [
+      4,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/30.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/31.jpg",
+    "shape": [
+      2,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/32.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/33.jpg",
+    "shape": [
+      2,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/34.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/35.jpg",
+    "shape": [
+      9,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/36.jpg",
+    "shape": [
+      9,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/4.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/5.jpg",
+    "shape": [
+      7,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/6.jpg",
+    "shape": [
+      8,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/7.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/8.jpg",
+    "shape": [
+      3,
+      7
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "models/yolov9t/samples/9.jpg",
+    "shape": [
+      1,
+      7
+    ],
+    "max_abs": 0.0
+  }
+]

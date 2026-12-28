@@ -1,0 +1,38 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 548B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 56B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254
+#4 resolve docker.io/library/python:3.11-slim-bookworm@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254 0.0s done
+#4 DONE 0.0s
+
+#5 [2/4] RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/4] RUN pip install --no-cache-dir torch==2.7.1+cpu torchvision==0.22.1+cpu --index-url https://download.pytorch.org/whl/cpu
+#6 CACHED
+
+#7 [4/4] RUN pip install --no-cache-dir ultralytics==8.3.27 numpy==1.26.4 opencv-python==4.11.0.86 onnx==1.17.0 onnxruntime==1.20.1
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:63169eeae95b51e0666ceb4c4412d889b511b0c77f39a87d0d29bc91d7abb038 done
+#8 exporting config sha256:5e52a8796983b0a5dc06f0b4972f7f0ac4f0b3212a05515732a47305b8a5910e done
+#8 exporting attestation manifest sha256:ddf12a4b7310400310617d667981bbdb2ca9ed57e22f4dcd8a3716ce90565392 0.0s done
+#8 exporting manifest list sha256:935894521dd7633616a0acd8384551edfb29e21b1bbe42bd6d8e3b75599a4aae 0.0s done
+#8 naming to docker.io/library/dxnn-meta:8.3.27
+#8 naming to docker.io/library/dxnn-meta:8.3.27 done
+#8 unpacking to docker.io/library/dxnn-meta:8.3.27 done
+#8 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/mym23swqqa4bekoohny0kpshr

@@ -1,0 +1,15 @@
+[INFO] - 
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : onnx/meta_yolov8m_768_basic.onnx
+[INFO] -   Config File      : configs/meta_yolov8m_768_basic.json
+[INFO] -   Output Directory : logs/20261228_183408_768_basic
+[INFO] - ================================================================================
+[INFO] - 
+[INFO] - Infection complete: Marked 12 MemoryOp(s) from NPU to CPU
+[INFO] - Final result: 1 NPU groups, 1 CPU groups
+[INFO] - Inserting preprocessing operations to NPU graph: 1 nodes added
+[INFO] - Added nodes: Div(x=255)
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim

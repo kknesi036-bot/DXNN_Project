@@ -1,0 +1,16 @@
+[INFO] - 
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : onnx/ufld_v1_culane_resnet18_basic.onnx
+[INFO] -   Config File      : configs/ufld_v1_culane_resnet18_basic.json
+[INFO] -   Output Directory : logs/20261228_181925_ufld_basic
+[INFO] - ================================================================================
+[INFO] - 
+[ERROR] - ========================================================================================================================
+[ERROR] - Error in surgery: DataLoaderError Invalid JSON Configuration for input 'images': The config specifies (1, 3, 288, 1422), but model requires (1, 3, 288, 800). Please check the preprocessing configuration.
+[ERROR] - ========================================================================================================================
+Failed to compile onnx/ufld_v1_culane_resnet18_basic.onnx.
+Error Log:
+	DataLoaderError: Invalid JSON Configuration for input 'images': The config specifies (1, 3, 288, 1422), but model requires (1, 3, 288, 800). Please check the preprocessing configuration.

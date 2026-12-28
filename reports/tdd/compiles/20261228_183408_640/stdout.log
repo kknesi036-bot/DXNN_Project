@@ -1,0 +1,17 @@
+[INFO] - Using optimization level 1. Compilation may take longer.
+[INFO] - For faster compilation, consider using --opt_level 0 (may increase NPU latency).
+[INFO] - 
+[INFO] - ================================================================================
+[INFO] -   COMPILATION CONFIGURATION
+[INFO] - ================================================================================
+[INFO] -   Compiler Version : 2.3.0
+[INFO] -   ONNX Model       : onnx/meta_yolov8m_640.onnx
+[INFO] -   Config File      : configs/meta_yolov8m_640.json
+[INFO] -   Output Directory : logs/20261228_183408_640
+[INFO] - ================================================================================
+[INFO] - 
+[INFO] - Infection complete: Marked 12 MemoryOp(s) from NPU to CPU
+[INFO] - Final result: 1 NPU groups, 1 CPU groups
+[INFO] - Inserting preprocessing operations to NPU graph: 1 nodes added
+[INFO] - Added nodes: Div(x=255)
+[INFO] - Skipped nodes (cannot be inserted in NPU graph): resize, convertColor, transpose, expandDim

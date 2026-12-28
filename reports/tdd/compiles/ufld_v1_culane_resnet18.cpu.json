@@ -1,0 +1,142 @@
+[
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-straight_lines1.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-straight_lines2.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test1.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test2.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test3.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test4.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test5.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-Advanced-Lane-Lines-test6.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-solidWhiteCurve.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-solidWhiteRight.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-solidYellowCurve.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-solidYellowCurve2.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-solidYellowLeft.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  },
+  {
+    "sample": "calibration/ufld_800x288/CarND-LaneLines-P1-whiteCarLaneSwitch.png",
+    "shape": [
+      1,
+      201,
+      18,
+      4
+    ],
+    "max_abs": 0.0
+  }
+]

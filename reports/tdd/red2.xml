@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="20" time="2.220" timestamp="2026-12-28T18:36:37.842475+00:00" hostname="fdeada3a92ce"><testcase classname="tests.test_pipeline" name="test_empty_cpu_filter" time="0.137"><failure message="Failed: DID NOT RAISE &lt;class 'ValueError'&gt;">/p/tests/test_pipeline.py:17: in test_empty_cpu_filter
+    with pytest.raises(ValueError): run_py(monkeypatch,'cpu_test.py','missing')
+E   Failed: DID NOT RAISE &lt;class 'ValueError'&gt;</failure></testcase><testcase classname="tests.test_pipeline" name="test_no_compiler_target" time="0.018"><failure message="Failed: DID NOT RAISE &lt;class 'SystemExit'&gt;">/p/tests/test_pipeline.py:21: in test_no_compiler_target
+    with pytest.raises(SystemExit) as e: run_py(monkeypatch,'compile.py')
+E   Failed: DID NOT RAISE &lt;class 'SystemExit'&gt;</failure></testcase><testcase classname="tests.test_pipeline" name="test_optimized_verify" time="0.577"><failure message="AssertionError: assert (0 != 0)&#10; +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/verify.py'], returncode=0, stdout=b'', stderr=b'').returncode">tests/test_pipeline.py:27: in test_optimized_verify
+    assert r.returncode!=0 and not (tmp_path/'dxnn/SHA256SUMS').exists()
+E   AssertionError: assert (0 != 0)
+E    +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/verify.py'], returncode=0, stdout=b'', stderr=b'').returncode</failure></testcase><testcase classname="tests.test_pipeline" name="test_package_hash_in_optimized_mode" time="0.128"><failure message="AssertionError: assert (0 != 0)&#10; +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/package.py'], returncode=0, stdout=b'DXM1-kit.tar.gz 1066 efbc2e91b8b4bd1f10f7574c017a92eadc8472eb482924c5a473ab449056306e\n', stderr=b'').returncode">tests/test_pipeline.py:40: in test_package_hash_in_optimized_mode
+    assert r.returncode!=0 and not (tmp_path/'DXM1-kit.tar.gz').exists()
+E   AssertionError: assert (0 != 0)
+E    +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/package.py'], returncode=0, stdout=b'DXM1-kit.tar.gz 1066 efbc2e91b8b4bd1f10f7574c017a92eadc8472eb482924c5a473ab449056306e\n', stderr=b'').returncode</failure></testcase><testcase classname="tests.test_pipeline" name="test_compiler[failure]" time="0.059" /><testcase classname="tests.test_pipeline" name="test_compiler[empty]" time="0.058" /><testcase classname="tests.test_pipeline" name="test_compiler[missing]" time="0.056" /><testcase classname="tests.test_pipeline" name="test_compiler[multiple]" time="0.063" /><testcase classname="tests.test_pipeline" name="test_compiler[garbage]" time="0.055"><failure message="Failed: DID NOT RAISE &lt;class 'SystemExit'&gt;">/p/tests/test_pipeline.py:67: in test_compiler
+    with pytest.raises(SystemExit) as e: run_py(monkeypatch,'compile.py','original')
+E   Failed: DID NOT RAISE &lt;class 'SystemExit'&gt;</failure></testcase><testcase classname="tests.test_pipeline" name="test_compiler[valid]" time="0.072" /><testcase classname="tests.test_pipeline" name="test_compiler[repeat]" time="0.081"><failure message="FileExistsError: [Errno 17] File exists: 'logs/20261228_183639_original'">/p/tests/test_pipeline.py:64: in test_compiler
+    run_py(monkeypatch,'compile.py','original')
+/p/tests/test_pipeline.py:12: in run_py
+    return runpy.run_path(str(script),run_name='__main__')
+/usr/lib/python3.10/runpy.py:289: in run_path
+    return _run_module_code(code, init_globals, run_name,
+/usr/lib/python3.10/runpy.py:96: in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+/usr/lib/python3.10/runpy.py:86: in _run_code
+    exec(code, run_globals)
+/p/scripts/compile.py:59: in &lt;module&gt;
+    if not run(k):
+/p/scripts/compile.py:37: in run
+    dest.mkdir()
+/usr/lib/python3.10/pathlib.py:1175: in mkdir
+    self._accessor.mkdir(self, mode)
+E   FileExistsError: [Errno 17] File exists: 'logs/20261228_183639_original'</failure></testcase><testcase classname="tests.test_pipeline" name="test_kit_double[meta]" time="0.036" /><testcase classname="tests.test_pipeline" name="test_kit_double[ufld]" time="0.015" /><testcase classname="tests.test_pipeline" name="test_kit_double[yolo]" time="0.013" /><testcase classname="tests.test_pipeline" name="test_kit_double[badinput]" time="0.012" /><testcase classname="tests.test_pipeline" name="test_kit_double[badcount]" time="0.011" /><testcase classname="tests.test_pipeline" name="test_kit_double[badshape]" time="0.002" /><testcase classname="tests.test_pipeline" name="test_kit_double[nan]" time="0.011" /><testcase classname="tests.test_pipeline" name="test_kit_double[hash]" time="0.011" /><testcase classname="tests.test_pipeline" name="test_kit_double[badnms]" time="0.013"><failure message="AssertionError: assert not True&#10; +  where True = exists()&#10; +    where exists = PosixPath('kit_results/yolo.npy').exists&#10; +      where PosixPath('kit_results/yolo.npy') = P((('kit_results/' + 'yolo') + '.npy'))">/p/tests/test_pipeline.py:104: in test_kit_double
+    assert not P('kit_results/'+n+'.npy').exists()
+E   AssertionError: assert not True
+E    +  where True = exists()
+E    +    where exists = PosixPath('kit_results/yolo.npy').exists
+E    +      where PosixPath('kit_results/yolo.npy') = P((('kit_results/' + 'yolo') + '.npy'))</failure></testcase></testsuite></testsuites>

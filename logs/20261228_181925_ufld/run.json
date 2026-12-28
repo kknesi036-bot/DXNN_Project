@@ -1,0 +1,17 @@
+{
+  "cmd": [
+    "dxcom",
+    "-m",
+    "onnx/ufld_v1_culane_resnet18.onnx",
+    "-c",
+    "configs/ufld_v1_culane_resnet18.json",
+    "-o",
+    "logs/20261228_181925_ufld"
+  ],
+  "source": "models/ufld/result/ufld_v1_culane_resnet18.onnx",
+  "onnx_sha256": "91a9c8364ffd2ec86cd0ca0f43552fbe4da1eb5880590e5da2130ca1525e6a77",
+  "calibration": 14,
+  "exit": 1,
+  "seconds": 9.119,
+  "peak_KiB_upper": 1370848
+}

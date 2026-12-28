@@ -1,0 +1,64 @@
+
+[1m===================== Model Information ======================[0m
+[1m Model File Path        : [1;36mdxnn/meta_yolov8m_768.dxnn[0m
+[1m .dxnn Format Version   : [1;32mv8[0m
+[1m DX-COM Version         : [1;32mv2.3.0-rc.6[0m
+
+[1m Model Input Tensors:[0m
+  - [1;36mimages[0m
+
+[1m Model Output Tensors:[0m
+  - [1;36moutput0[0m
+
+[1m Model Memory Usage:[0m
+  - [1mTotal             : [1;35m389.41 MB (408,325,824 bytes)[0m
+  - [1mBuffers           : [1;35m362.81 MB (380,436,480 bytes)[0m
+  - [1mNPU Tasks Count   : [1;35m1[0m
+  - [1mBuffer Pool Size  : [1;35mx6[0m
+
+[1m================== Task Graph Information ====================[0m
+
+[1m-------------------- Task Dependencies -----------------------
+[0m
+  [1;36mnpu_0[0m [1;32m[NPU][0m[1;33m (model input)[0m
+  [90mnpu_0[90m -> [1;36mcpu_0[0m [1;34m[CPU][0m[1;33m (model output)[0m
+
+[1m---------------------- Task Details --------------------------[0m
+
+[1m[1;32mTask[0][0m: [1;36mnpu_0[0m [1;32m[NPU][0m[1;33m (model input)[0m
+  +- Dependencies: [] [90m->[0m [1;36mnpu_0[0m [90m->[0m [[1;36mcpu_0[0m]
+  +- Memory Usage (NPU Device)
+  |  +- Total        : [1m389.41 MB (408,325,824 bytes)[0m
+  |  +- Model        : 26.60 MB (27,889,344 bytes)
+  |  +- Buffers (x6) : 362.81 MB (380,436,480 bytes)
+  |     +- Input buffers  : 10.12 MB (10,616,832 bytes) [90m(1.69 MB (1,769,472 bytes) x 6)[0m
+  |     +- Output buffers : 352.69 MB (369,819,648 bytes) [90m(58.78 MB (61,636,608 bytes) x 6)[0m
+  |
+  |  [90mLogical tensor size vs Device footprint:[0m
+  |     +- Input  (logical) : 1.69 MB (1,769,472 bytes)
+  |     +- Output (logical) : 3.14 MB (3,290,112 bytes)
+  |     +- Output (device)  : 58.78 MB (61,636,608 bytes) [1;33m(includes scratch memory)[0m
+  +- [1mInputs:[0m
+  |  +- [1;36mimages[0m[90m {shape: [1, 768, 768, 3], dtype: uint8, size: 1.69 MB (1,769,472 bytes)}[0m[90m [layout: PRE_IM2COL][0m
+  +- [1mOutputs:[0m
+     +- [1;36m/model.22/cv3.0/cv3.0.2/Conv_output_0[0m[90m {shape: [1, 4, 96, 96], dtype: float32, size: 144.00 KB (147,456 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+     +- [1;36m/model.22/cv2.0/cv2.0.2/Conv_output_0[0m[90m {shape: [1, 64, 96, 96], dtype: float32, size: 2.25 MB (2,359,296 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+     +- [1;36m/model.22/cv3.1/cv3.1.2/Conv_output_0[0m[90m {shape: [1, 4, 48, 48], dtype: float32, size: 36.00 KB (36,864 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+     +- [1;36m/model.22/cv2.1/cv2.1.2/Conv_output_0[0m[90m {shape: [1, 64, 48, 48], dtype: float32, size: 576.00 KB (589,824 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+     +- [1;36m/model.22/cv3.2/cv3.2.2/Conv_output_0[0m[90m {shape: [1, 4, 24, 24], dtype: float32, size: 9.00 KB (9,216 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+     +- [1;36m/model.22/cv2.2/cv2.2.2/Conv_output_0[0m[90m {shape: [1, 64, 24, 24], dtype: float32, size: 144.00 KB (147,456 bytes)}[0m[90m [layout: ALIGNED, transpose: CHANNEL_LAST_TO_FIRST][0m
+
+[1m[1;34mTask[1][0m: [1;36mcpu_0[0m [1;34m[CPU][0m[1;33m (model output)[0m
+  +- Dependencies: [[1;36mnpu_0[0m] [90m->[0m [1;36mcpu_0[0m [90m->[0m []
+  +- Buffer Usage (Host Memory)
+  |  +- Buffers (x6) : 21.04 MB (22,063,104 bytes)
+  |     +- In: 3.14 MB (3,290,112 bytes), Out: 378.00 KB (387,072 bytes)
+  +- [1mInputs:[0m
+  |  +- [1;36m/model.22/cv2.0/cv2.0.2/Conv_output_0[0m[90m {shape: [1, 64, 96, 96], dtype: float32, size: 2.25 MB (2,359,296 bytes)}[0m
+  |  +- [1;36m/model.22/cv3.0/cv3.0.2/Conv_output_0[0m[90m {shape: [1, 4, 96, 96], dtype: float32, size: 144.00 KB (147,456 bytes)}[0m
+  |  +- [1;36m/model.22/cv2.2/cv2.2.2/Conv_output_0[0m[90m {shape: [1, 64, 24, 24], dtype: float32, size: 144.00 KB (147,456 bytes)}[0m
+  |  +- [1;36m/model.22/cv3.2/cv3.2.2/Conv_output_0[0m[90m {shape: [1, 4, 24, 24], dtype: float32, size: 9.00 KB (9,216 bytes)}[0m
+  |  +- [1;36m/model.22/cv2.1/cv2.1.2/Conv_output_0[0m[90m {shape: [1, 64, 48, 48], dtype: float32, size: 576.00 KB (589,824 bytes)}[0m
+  |  +- [1;36m/model.22/cv3.1/cv3.1.2/Conv_output_0[0m[90m {shape: [1, 4, 48, 48], dtype: float32, size: 36.00 KB (36,864 bytes)}[0m
+  +- [1mOutputs:[0m
+     +- [1;36moutput0[0m[90m {shape: [1, 8, 12096], dtype: float32, size: 378.00 KB (387,072 bytes)}[0m

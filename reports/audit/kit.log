@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/p/scripts/kit_test.py", line 48, in <module>
+    run(path)
+  File "/p/scripts/kit_test.py", line 19, in run
+    from dx_engine import InferenceEngine,InferenceOption
+ModuleNotFoundError: No module named 'dx_engine'

@@ -1,0 +1,71 @@
+FFFF....F.F........F                                                     [100%]
+=================================== FAILURES ===================================
+____________________________ test_empty_cpu_filter _____________________________
+/p/tests/test_pipeline.py:17: in test_empty_cpu_filter
+    with pytest.raises(ValueError): run_py(monkeypatch,'cpu_test.py','missing')
+E   Failed: DID NOT RAISE <class 'ValueError'>
+----------------------------- Captured stderr call -----------------------------
+[0;93m2026-12-28 18:36:38.082349003 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+___________________________ test_no_compiler_target ____________________________
+/p/tests/test_pipeline.py:21: in test_no_compiler_target
+    with pytest.raises(SystemExit) as e: run_py(monkeypatch,'compile.py')
+E   Failed: DID NOT RAISE <class 'SystemExit'>
+____________________________ test_optimized_verify _____________________________
+tests/test_pipeline.py:27: in test_optimized_verify
+    assert r.returncode!=0 and not (tmp_path/'dxnn/SHA256SUMS').exists()
+E   AssertionError: assert (0 != 0)
+E    +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/verify.py'], returncode=0, stdout=b'', stderr=b'').returncode
+_____________________ test_package_hash_in_optimized_mode ______________________
+tests/test_pipeline.py:40: in test_package_hash_in_optimized_mode
+    assert r.returncode!=0 and not (tmp_path/'DXM1-kit.tar.gz').exists()
+E   AssertionError: assert (0 != 0)
+E    +  where 0 = CompletedProcess(args=['/usr/bin/python3', '-O', '/p/scripts/package.py'], returncode=0, stdout=b'DXM1-kit.tar.gz 1066 efbc2e91b8b4bd1f10f7574c017a92eadc8472eb482924c5a473ab449056306e\n', stderr=b'').returncode
+____________________________ test_compiler[garbage] ____________________________
+/p/tests/test_pipeline.py:67: in test_compiler
+    with pytest.raises(SystemExit) as e: run_py(monkeypatch,'compile.py','original')
+E   Failed: DID NOT RAISE <class 'SystemExit'>
+----------------------------- Captured stdout call -----------------------------
+['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_183639_original']
+{'cmd': ['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_183639_original'], 'source': 'models/yolov9t/original.onnx', 'onnx_sha256': 'f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d', 'calibration': 1, 'exit': 0, 'seconds': 0.0, 'peak_KiB_upper': 92632, 'bytes': 7, 'sha256': '795b6904e54f82411df4b0e27a373a55eea3f9d66dac5a9bce1dd92f7b401da5'}
+____________________________ test_compiler[repeat] _____________________________
+/p/tests/test_pipeline.py:64: in test_compiler
+    run_py(monkeypatch,'compile.py','original')
+/p/tests/test_pipeline.py:12: in run_py
+    return runpy.run_path(str(script),run_name='__main__')
+/usr/lib/python3.10/runpy.py:289: in run_path
+    return _run_module_code(code, init_globals, run_name,
+/usr/lib/python3.10/runpy.py:96: in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+/usr/lib/python3.10/runpy.py:86: in _run_code
+    exec(code, run_globals)
+/p/scripts/compile.py:59: in <module>
+    if not run(k):
+/p/scripts/compile.py:37: in run
+    dest.mkdir()
+/usr/lib/python3.10/pathlib.py:1175: in mkdir
+    self._accessor.mkdir(self, mode)
+E   FileExistsError: [Errno 17] File exists: 'logs/20261228_183639_original'
+----------------------------- Captured stdout call -----------------------------
+['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_183639_original']
+{'cmd': ['dxcom', '-m', 'onnx/yolov9t_license_plate_384_original.onnx', '-c', 'configs/yolov9t_license_plate_384_original.json', '-o', 'logs/20261228_183639_original'], 'source': 'models/yolov9t/original.onnx', 'onnx_sha256': 'f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d', 'calibration': 1, 'exit': 0, 'seconds': 0.004, 'peak_KiB_upper': 92632, 'bytes': 7637063, 'sha256': '7574d0d1ef8a66438bb269ea4acdcc12296911d0e0b4a95148b9c39354c5ec73'}
+___________________________ test_kit_double[badnms] ____________________________
+/p/tests/test_pipeline.py:104: in test_kit_double
+    assert not P('kit_results/'+n+'.npy').exists()
+E   AssertionError: assert not True
+E    +  where True = exists()
+E    +    where exists = PosixPath('kit_results/yolo.npy').exists
+E    +      where PosixPath('kit_results/yolo.npy') = P((('kit_results/' + 'yolo') + '.npy'))
+----------------------------- Captured stdout call -----------------------------
+[]
+첫 동기 호출 ms 0.0031859999580774456
+yolo 실기 출력 (1, 6) FP32 기준 (0, 7)
+-------------------- generated xml file: /p/tests/red2.xml ---------------------
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_empty_cpu_filter - Failed: DID NOT RAISE ...
+FAILED tests/test_pipeline.py::test_no_compiler_target - Failed: DID NOT RAIS...
+FAILED tests/test_pipeline.py::test_optimized_verify - AssertionError: assert...
+FAILED tests/test_pipeline.py::test_package_hash_in_optimized_mode - Assertio...
+FAILED tests/test_pipeline.py::test_compiler[garbage] - Failed: DID NOT RAISE...
+FAILED tests/test_pipeline.py::test_compiler[repeat] - FileExistsError: [Errn...
+FAILED tests/test_pipeline.py::test_kit_double[badnms] - AssertionError: asse...
+7 failed, 13 passed in 2.22s

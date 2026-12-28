@@ -1,0 +1,10 @@
+/usr/local/lib/python3.11/site-packages/ultralytics/nn/modules/head.py:104: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if self.dynamic or self.shape != shape:
+Traceback (most recent call last):
+  File "/in/export.py", line 83, in <module>
+    info['conv_macs']=macs(m)
+                      ^^^^^^^
+  File "/in/export.py", line 24, in macs
+    counts[n.name]=math.prod(y)*x[1]*math.prod(a['kernel_shape'])//a.get('group',1)
+                   ^^^^^^^^^^^^
+TypeError: can't multiply sequence by non-int of type 'str'

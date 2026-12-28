@@ -1,0 +1,44 @@
+
+[1m===================== Model Information ======================[0m
+[1m Model File Path        : [1;36mlogs/20261228_181546_sample/MobileNetV2-1.dxnn[0m
+[1m .dxnn Format Version   : [1;32mv8[0m
+[1m DX-COM Version         : [1;32mv2.3.0-rc.6[0m
+
+[1m Model Input Tensors:[0m
+  - [1;36minput.1[0m
+
+[1m Model Output Tensors:[0m
+  - [1;36m536[0m
+
+[1m Model Memory Usage:[0m
+  - [1mTotal             : [1;35m13.82 MB (14,491,456 bytes)[0m
+  - [1mBuffers           : [1;35m10.11 MB (10,604,544 bytes)[0m
+  - [1mNPU Tasks Count   : [1;35m1[0m
+  - [1mBuffer Pool Size  : [1;35mx6[0m
+
+[1m================== Task Graph Information ====================[0m
+
+[1m-------------------- Task Dependencies -----------------------
+[0m
+  [1;36mnpu_0[0m [1;32m[NPU][0m[1;33m (model input)[0m[1;33m (model output)[0m
+
+[1m---------------------- Task Details --------------------------[0m
+
+[1m[1;32mTask[0][0m: [1;36mnpu_0[0m [1;32m[NPU][0m[1;33m (model input)[0m[1;33m (model output)[0m
+  +- Dependencies: [] [90m->[0m [1;36mnpu_0[0m [90m->[0m []
+  +- Memory Usage (NPU Device)
+  |  +- Total        : [1m13.82 MB (14,491,456 bytes)[0m
+  |  +- Model        : 3.71 MB (3,886,912 bytes)
+  |  +- Buffers (x6) : 10.11 MB (10,604,544 bytes)
+  |     +- Input buffers  : 924.00 KB (946,176 bytes) [90m(154.00 KB (157,696 bytes) x 6)[0m
+  |     +- Output buffers : 9.21 MB (9,658,368 bytes) [90m(1.54 MB (1,609,728 bytes) x 6)[0m
+  |
+  |  [90mLogical tensor size vs Device footprint:[0m
+  |     +- Input  (logical) : 147.00 KB (150,528 bytes)
+  |     +- Input  (device)  : 154.00 KB (157,696 bytes) [1;33m(NPU format conversion)[0m
+  |     +- Output (logical) : 3.91 KB (4,000 bytes)
+  |     +- Output (device)  : 1.54 MB (1,609,728 bytes) [1;33m(includes scratch memory)[0m
+  +- [1mInputs:[0m
+  |  +- [1;36minput.1[0m[90m {shape: [1, 224, 224, 3], dtype: uint8, size: 147.00 KB (150,528 bytes)}[0m[90m [layout: PRE_IM2COL][0m
+  +- [1mOutputs:[0m
+     +- [1;36m536[0m[90m {shape: [1, 1000], dtype: float32, size: 3.91 KB (4,000 bytes)}[0m[90m [layout: ALIGNED, transpose: TRANSPOSE_NONE][0m

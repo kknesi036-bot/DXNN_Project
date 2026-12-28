@@ -1,0 +1,16 @@
+PASS PowerShell syntax
+FAIL roads location 현재 폴더에 잘못 저장됨
+PASS meta download failure
+PASS plate download failure
+cef43f9a69a8df650ad9119b107df13cd3903836
+cef43f9a69a8df650ad9119b107df13cd3903836
+PASS ufld wrong revision
+PASS default rebuild plan
+PASS full rebuild plan
+PASS rebuild stops on failure
+PASS wheel hash
+Exception: C:\Users\kknes\Documents\Codex\2026-12-29\new-chat-8\outputs\DXNN_Project\tests\windows.ps1:72
+Line |
+  72 |  if($errorsFound.Count){throw "$errorsFound"}
+     |                         ~~~~~~~~~~~~~~~~~~~~
+     | roads location

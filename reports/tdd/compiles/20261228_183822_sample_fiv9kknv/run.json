@@ -1,0 +1,19 @@
+{
+  "cmd": [
+    "dxcom",
+    "-m",
+    "onnx/MobileNetV2-1.onnx",
+    "-c",
+    "configs/MobileNetV2-1.json",
+    "-o",
+    "logs/20261228_183822_sample_fiv9kknv"
+  ],
+  "source": null,
+  "onnx_sha256": "37d8f48d69406440da8a852ad5c30598cc31b7c6551132512cff5511b3b0ab07",
+  "calibration": 100,
+  "exit": 0,
+  "seconds": 10.886,
+  "peak_KiB_upper": 593768,
+  "bytes": 7637063,
+  "sha256": "987e7881fd9f76755e2d5bac15a66da00776ffa9a3458804e5817f43ce91881e"
+}

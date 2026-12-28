@@ -1,0 +1,6 @@
+ufld_v1_culane_resnet18.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 50364288)]
+ufld_v1_culane_resnet18 ['/cls/cls.2/Gemm_output_0']
+14 0.0 {'Reshape': 1}
+yolov9t_license_plate_384.dxnn 100 ['npu_0', 'cpu_0'] [('npu_0', 8955648)]
+yolov9t_license_plate_384 ['/model/model.22/cv2.0/cv2.0.2/Conv_output_0', '/model/model.22/cv3.0/cv3.0.2/Conv_output_0', '/model/model.22/cv2.1/cv2.1.2/Conv_output_0', '/model/model.22/cv3.1/cv3.1.2/Conv_output_0', '/model/model.22/cv2.2/cv2.2.2/Conv_output_0', '/model/model.22/cv3.2/cv3.2.2/Conv_output_0']
+36 0.0 {'Concat': 8, 'Reshape': 10, 'Split': 2, 'Sigmoid': 1, 'Transpose': 4, 'Softmax': 1, 'Conv': 1, 'Add': 6, 'Mul': 6, 'Gather': 10, 'ReduceMax': 1, 'ArgMax': 1, 'Cast': 3, 'MatMul': 1, 'NonMaxSuppression': 1, 'Unsqueeze': 1}

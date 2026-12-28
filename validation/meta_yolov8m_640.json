@@ -1,0 +1,617 @@
+{
+  "header": {
+    "version": 8,
+    "signature": "DXNN",
+    "size": 8192,
+    "encode_type": "utf-8",
+    "bytes_order": "little",
+    "hw_config": {
+      "chip_version": "M1A",
+      "mac": 4,
+      "is_unsigned": false
+    },
+    "data": {
+      "merged_model": {
+        "type": "bytes",
+        "offset": 0,
+        "size": 0
+      },
+      "npu_models": {
+        "npu_0": {
+          "type": "bytes",
+          "offset": 37086,
+          "size": 26231296
+        }
+      },
+      "cpu_models": {
+        "cpu_0": {
+          "type": "bytes",
+          "offset": 26269161,
+          "size": 173933
+        }
+      },
+      "graph_info": {
+        "type": "str",
+        "offset": 26443094,
+        "size": 3322
+      },
+      "compile_config": {
+        "type": "str",
+        "offset": 26268382,
+        "size": 779
+      },
+      "compiled_data": {
+        "M1A_4K": {
+          "npu_0": {
+            "rmap": {
+              "type": "bytes",
+              "offset": 26446416,
+              "size": 667200
+            },
+            "weight": {
+              "type": "bytes",
+              "offset": 27113616,
+              "size": 27309504
+            },
+            "rmap_info": {
+              "type": "str",
+              "offset": 54423120,
+              "size": 4750
+            },
+            "bitmatch": {
+              "type": "bytes",
+              "offset": 54427870,
+              "size": 336000
+            },
+            "sim_info": {
+              "type": "bytes",
+              "offset": 54763870,
+              "size": 179
+            }
+          }
+        }
+      },
+      "vis_npu_models": {
+        "npu_0": {
+          "type": "bytes",
+          "offset": 0,
+          "size": 37086
+        }
+      },
+      "vis_cpu_models": {}
+    },
+    "cipher_manager": {
+      "_serializer": {
+        "use_pickle": false
+      },
+      "_cipher": "DXCipherV2"
+    }
+  },
+  "config": {
+    "input_shapes": {
+      "images": [
+        1,
+        3,
+        640,
+        640
+      ]
+    },
+    "is_dummy_loader": false,
+    "is_custom_loader": false,
+    "search_calibration_num": false,
+    "search_calibration_num_arguments": null,
+    "package": null,
+    "args": null,
+    "kwargs": null,
+    "dataset_path": "models/meta_yolov8m/export/calib_640",
+    "file_extensions": [
+      "jpeg",
+      "jpg",
+      "png",
+      "JPEG"
+    ],
+    "calibration_num": 100,
+    "calibration_method": "ema",
+    "preprocessings": [
+      {
+        "resize": {
+          "width": 640,
+          "height": 640,
+          "mode": "torchvision",
+          "interpolation": "BILINEAR"
+        }
+      },
+      {
+        "convertColor": {
+          "form": "BGR2RGB"
+        }
+      },
+      {
+        "div": {
+          "x": 255
+        }
+      },
+      {
+        "transpose": {
+          "axis": [
+            2,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "expandDim": {
+          "axis": 0
+        }
+      }
+    ],
+    "train_batchsize": 32,
+    "num_samples": 1024,
+    "ppu": null,
+    "device": "cpu",
+    "enhanced_scheme": {},
+    "outputs": null,
+    "compile_version": "2.3.0-rc.6",
+    "seed": 42
+  },
+  "graph": {
+    "offloading": false,
+    "inputs": [
+      "images"
+    ],
+    "outputs": [
+      "output0"
+    ],
+    "toposort_order": [
+      "npu_0",
+      "cpu_0"
+    ],
+    "graphs": [
+      {
+        "name": "npu_0",
+        "device": "NPU",
+        "inputs": [
+          {
+            "name": "images",
+            "owner": null,
+            "users": [
+              "npu_0"
+            ],
+            "head": true,
+            "tail": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "/model.22/cv3.0/cv3.0.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv2.0/cv2.0.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv2.1/cv2.1.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv3.1/cv3.1.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv2.2/cv2.2.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv3.2/cv3.2.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          }
+        ],
+        "head": true,
+        "tail": false
+      },
+      {
+        "name": "cpu_0",
+        "device": "CPU",
+        "inputs": [
+          {
+            "name": "/model.22/cv2.0/cv2.0.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv3.0/cv3.0.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv2.2/cv2.2.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv3.2/cv3.2.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv2.1/cv2.1.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          },
+          {
+            "name": "/model.22/cv3.1/cv3.1.2/Conv_output_0",
+            "owner": "npu_0",
+            "users": [
+              "cpu_0"
+            ],
+            "head": false,
+            "tail": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "output0",
+            "owner": "cpu_0",
+            "users": [],
+            "head": false,
+            "tail": true
+          }
+        ],
+        "head": false,
+        "tail": true
+      }
+    ]
+  },
+  "rmap": {
+    "npu_0": {
+      "version": {
+        "npu": "M1A_4K",
+        "rmap": "v0.10.6",
+        "rmapInfo": "2.3.0-rc.6",
+        "opt_level": "M-master"
+      },
+      "name": "npu_0",
+      "mode": "release",
+      "npu": {
+        "mac": 4096
+      },
+      "size": 65992704,
+      "counts": {
+        "layer": 213,
+        "cmd": 695
+      },
+      "memory": [
+        {
+          "name": "RMAP",
+          "offset": 0,
+          "size": 667200,
+          "type": "DRAM"
+        },
+        {
+          "name": "WEIGHT",
+          "offset": 0,
+          "size": 27309504,
+          "type": "DRAM"
+        },
+        {
+          "name": "INPUT",
+          "offset": 0,
+          "size": 1228800,
+          "type": "DRAM"
+        },
+        {
+          "name": "OUTPUT",
+          "offset": 0,
+          "size": 36787200,
+          "type": "DRAM"
+        },
+        {
+          "name": "TEMP",
+          "offset": 0,
+          "size": 0,
+          "type": "DRAM"
+        }
+      ],
+      "inputs": [
+        {
+          "name": "images",
+          "dtype": "UINT8",
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "name_encoded": "%arg0",
+          "dtype_encoded": "UINT8",
+          "shape_encoded": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "layout": "PRE_IM2COL",
+          "align_unit": 64,
+          "transpose": null,
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "INPUT",
+            "offset": 0,
+            "size": 1228800,
+            "type": "DRAM"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "/model.22/cv3.0/cv3.0.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            4,
+            80,
+            80
+          ],
+          "name_encoded": "%560",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            80,
+            80,
+            4
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 0,
+            "size": 409600,
+            "type": "DRAM"
+          }
+        },
+        {
+          "name": "/model.22/cv2.0/cv2.0.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            64,
+            80,
+            80
+          ],
+          "name_encoded": "%516",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 409600,
+            "size": 1638400,
+            "type": "DRAM"
+          }
+        },
+        {
+          "name": "/model.22/cv2.1/cv2.1.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            64,
+            40,
+            40
+          ],
+          "name_encoded": "%521",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 2048000,
+            "size": 409600,
+            "type": "DRAM"
+          }
+        },
+        {
+          "name": "/model.22/cv3.1/cv3.1.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            4,
+            40,
+            40
+          ],
+          "name_encoded": "%554",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            40,
+            40,
+            4
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 2457600,
+            "size": 102400,
+            "type": "DRAM"
+          }
+        },
+        {
+          "name": "/model.22/cv2.2/cv2.2.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            64,
+            20,
+            20
+          ],
+          "name_encoded": "%542",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            20,
+            20,
+            64
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 2560000,
+            "size": 102400,
+            "type": "DRAM"
+          }
+        },
+        {
+          "name": "/model.22/cv3.2/cv3.2.2/Conv_output_0",
+          "dtype": "FLOAT32",
+          "shape": [
+            1,
+            4,
+            20,
+            20
+          ],
+          "name_encoded": "%548",
+          "dtype_encoded": "FLOAT32",
+          "shape_encoded": [
+            1,
+            20,
+            20,
+            4
+          ],
+          "layout": "ALIGNED",
+          "align_unit": 16,
+          "transpose": "CHANNEL_LAST_TO_FIRST",
+          "scale": null,
+          "bias": null,
+          "memory": {
+            "name": "OUTPUT",
+            "offset": 2662400,
+            "size": 25600,
+            "type": "DRAM"
+          }
+        }
+      ]
+    }
+  },
+  "ops": {
+    "cpu_0": {
+      "Concat": 6,
+      "Reshape": 5,
+      "Split": 2,
+      "Sigmoid": 1,
+      "Transpose": 1,
+      "Softmax": 1,
+      "Conv": 1,
+      "Add": 4,
+      "Mul": 4
+    },
+    "npu_0": {
+      "Conv": 91,
+      "SiLU": 85,
+      "Add": 12,
+      "Concat": 13,
+      "MaxPool": 3,
+      "Resize": 2
+    }
+  },
+  "log": "logs/20261228_181937_640/run.json",
+  "run": {
+    "cmd": [
+      "dxcom",
+      "-m",
+      "onnx/meta_yolov8m_640.onnx",
+      "-c",
+      "configs/meta_yolov8m_640.json",
+      "-o",
+      "logs/20261228_181937_640"
+    ],
+    "source": "models/meta_yolov8m/export/meta_yolov8m_640.onnx",
+    "onnx_sha256": "888756eab0d2da34e2eafce37754107bb724102a855f702c9e489f20641b48cd",
+    "calibration": 84,
+    "exit": 0,
+    "seconds": 381.359,
+    "peak_KiB_upper": 1370848,
+    "bytes": 54772241,
+    "sha256": "d5b14d81607f8d72b5bb8e9cef77edc733e8e372bf8d87c1d95a26b7ab72a76b"
+  }
+}
